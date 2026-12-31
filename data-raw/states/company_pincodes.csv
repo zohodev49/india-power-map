@@ -1,0 +1,36 @@
+state,pincodes,supplier,could_also_be,reason
+Maharashtra,400001-400022 400025-400028 400030-400037,BEST,Tata Power,BEST supplies the island city. Tata Power also has a licence here.
+Maharashtra,400042 400078 400080-400082,MSEDCL (Mahavitaran),,"Mahavitaran supplies Mulund and Bhandup, unlike the rest of Mumbai."
+Maharashtra,400023-400104 401101 401105-401107,Adani Electricity,Tata Power,"Both companies have a licence here, so the customer chooses."
+Maharashtra,421302 421305 421308,Torrent Power,MSEDCL (Mahavitaran),Torrent Power runs the supply in Bhiwandi for Mahavitaran.
+Maharashtra,400605 400612,Torrent Power,MSEDCL (Mahavitaran),"Torrent Power runs the supply in Shil, Mumbra and Kalwa for Mahavitaran."
+Maharashtra,423105 423203,CESC,MSEDCL (Mahavitaran),CESC runs the supply in Malegaon city for Mahavitaran.
+Rajasthan,324001-324010,CESC Rajasthan,JVVNL (Jaipur),CESC Rajasthan runs the supply in Kota city for JVVNL.
+Rajasthan,321001,CESC Rajasthan,JVVNL (Jaipur),CESC Rajasthan runs the supply in Bharatpur city for JVVNL.
+Rajasthan,334001-334006 334401 334403,CESC Rajasthan,JdVVNL (Jodhpur),CESC Rajasthan runs the supply in Bikaner city for JdVVNL.
+Rajasthan,305001-305009,Tata Power Ajmer,AVVNL (Ajmer),Tata Power runs the supply in Ajmer city for AVVNL.
+Uttar Pradesh,282001-282010,Torrent Power,DVVNL,Torrent Power runs the supply in Agra city for DVVNL.
+Uttar Pradesh,208001-208027,KESCO,DVVNL,KESCO supplies Kanpur city. DVVNL supplies the areas around it.
+Uttar Pradesh,201306 201308 201310-201312 201314 201315 201318,NPCL,PVVNL,NPCL supplies Greater Noida. PVVNL supplies Noida and the rest of the district.
+Uttar Pradesh,203201 203207,PVVNL,NPCL,"Close to the edge of Greater Noida, which NPCL supplies."
+West Bengal,700047 700061 700063 700070 700084 700096 700103 700104 700153 700154,WBSEDCL,CESC,"On the edge of Kolkata, where the two companies meet."
+West Bengal,700064 700091 700097 700098 700106 700135 700136 700156 700160 700161 700163,WBSEDCL,,WBSEDCL supplies Salt Lake and New Town.
+West Bengal,700001-700063 700065-700090 700092-700096 700099 700100 700105 700107,CESC,,CESC supplies Kolkata city.
+West Bengal,700101 700102 700108-700123 700137-700143 711105 711108-711115 711201-711206 711227 712201-712250 712258,CESC,WBSEDCL,CESC supplies the towns along the river near Kolkata. WBSEDCL supplies the areas beyond.
+West Bengal,743122-743136,WBSEDCL,CESC,Near the northern edge of the area CESC supplies.
+West Bengal,711101-711107,CESC,,CESC supplies Howrah city.
+West Bengal,713301-713305 713322-713326 713333-713347 713358-713376,WBSEDCL,IPCL,IPCL has a licence for parts of the Asansol and Raniganj area.
+Jharkhand,831001 831003-831005 831007-831011 831017 831019 831021,Tata Steel,JBVNL,Tata Steel holds the licence for Jamshedpur. JBVNL supplies the areas around it.
+Jharkhand,831013 831014 832108 832109,JBVNL,Tata Steel UISL,Both have a licence in Saraikela Kharsawan district.
+Jharkhand,827001-827012,SAIL Bokaro,JBVNL,The steel company SAIL holds the licence for its Bokaro township.
+Delhi,110001 110004 110011 110021 110023 110069 110102,NDMC,,NDMC supplies the New Delhi council area.
+Delhi,110003,NDMC,BRPL,Close to where two companies meet.
+Delhi,110010,MES (army),BRPL,The army supplies the cantonment itself.
+Delhi,110005 110008 110012,BYPL,TPDDL,Close to where two companies meet.
+Delhi,110007,TPDDL,BYPL,Close to where two companies meet.
+Delhi,110015 110035,TPDDL,BRPL,Close to where two companies meet.
+Delhi,110026 110028 110064,BRPL,TPDDL,Close to where two companies meet.
+Delhi,110081,TPDDL,BRPL,Close to where two companies meet.
+Delhi,110002 110006 110031 110032 110051 110053 110055 110060 110090-110096 110106 110151 110195,BYPL,,BYPL supplies east and central Delhi.
+Delhi,110009 110033 110034 110036 110039 110040 110042 110052 110054 110056 110082-110086 110088 110089 110099 110110,TPDDL,,TPDDL supplies north and north-west Delhi.
+Delhi,110013 110014 110016-110020 110022 110024 110025 110027 110029 110030 110037 110038 110041 110043-110049 110057-110059 110061-110063 110065-110068 110070-110080 110087 110097 110119 110124,BRPL,,BRPL supplies south and west Delhi.

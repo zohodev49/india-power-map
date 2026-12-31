@@ -1,0 +1,27 @@
+order_row,million_units,name,kind,fuel,plant_id,lat,lon,position,map_label,note,bucket
+Table 4-4: Sabarmati (AMGEN),2405.05,Sabarmati (AMGEN),plant,coal,sabarmati-d-f-stations,,,exact,Sabarmati,"Owned by Torrent Power, inside Ahmedabad.",
+Table 4-4: SUGEN,2923.78,SUGEN,plant,gas,sugen-ccpp,,,exact,SUGEN site,"Owned by Torrent Power, near Surat.",
+Table 4-4: UNOSUGEN,543.17,UNOSUGEN,plant,gas,unosugen-ccpp,,,exact,,"Owned by Torrent Power, next to SUGEN.",
+Table 4-11: Nakhatrana wind,224.56,Nakhatrana wind,plant,wind,,23.3538,69.2635,area,Nakhatrana,Wind farm in Kutch.,
+Table 4-11: Jamanwada wind,125.28,Jamanwada wind,plant,wind,,23.6326,68.8287,area,Jamanwada,"Wind farm in Kutch, placed at the middle of Lakhpat taluka.",
+Table 4-11: Mahuva wind,120.96,Mahuva wind,plant,wind,,21.0888,71.7674,area,Mahuva,Wind farm in Bhavnagar district.,
+Table 4-11: Mahidad wind,110.54,Mahidad wind,plant,wind,,22.3534,71.1683,area,Mahidad,"Wind farm in Rajkot and Surendranagar districts, placed at the middle of Chotila taluka.",
+Table 4-11: Lalpur wind,66.81,Lalpur wind,plant,wind,,22.19,69.9575,area,Lalpur,Wind farm in Jamnagar district.,
+Table 4-11: Torrent Saurya Urja 2 solar,188.66,Torrent Saurya Urja 2 solar,plant,solar,,,,none,,"Two sites, in Surendranagar and Patan. The order gives one figure for both, so it is not on the map.",
+Table 4-11: GENSU solar,112.18,GENSU solar,plant,solar,,21.3352,73.0001,exact,,"Owned by Torrent Power, next to SUGEN.",
+Table 4-11: Charanka solar (Torrent Solargen),81.15,Charanka solar (Torrent Solargen),plant,solar,osm-charanka-solar-park-17501686,,,exact,Charanka,One plant inside the larger Charanka solar park.,
+Table 4-11: Rooftop solar,153.93,Rooftop solar,group,solar,,,,none,,Many small roofs.,
+Table 4-11: Kindle solar,75.64,Kindle solar,group,solar,,,,none,,,
+Table 4-11: SMC solar,7.84,SMC solar,group,solar,,,,none,,,
+Table 4-11: Azure Power solar,2.66,Azure Power solar,group,solar,,,,none,,,
+Table 4-11: Ananth Solar,1.27,Ananth Solar,group,solar,,,,none,,,
+Table 4-11: GPCL solar,0.99,GPCL solar,group,solar,,,,none,,,
+Table 4-11: GPCB solar,0.01,GPCB solar,group,solar,,,,none,,,
+Table 4-11: CLP wind,72.38,CLP wind,group,wind,,,,none,,,
+Table 4-11: Other wind,9.43,Other wind,group,wind,,,,none,,,
+Table 4-7: AEL,642.94,AEL,trader,,,,,none,,,Bought through traders
+Table 4-7: NVVNL,111.04,NVVNL,trader,,,,,none,,,Bought through traders
+Table 4-7: Tata Power,104.46,Tata Power,trader,,,,,none,,,Bought through traders
+Table 4-7: Manikaran,17.52,Manikaran,trader,,,,,none,,,Bought through traders
+Table 4-7: Power exchange,5522.97,Power exchange,exchange,,,,,none,,,Power exchange
+Worked out: Renewable power not itemised,36.40,Renewable power not itemised,other,,,,,none,,"The gap between Table 4-4 (1,390.69) and Table 4-11 (1,354.29). It is close to the 36.03 of renewable transmission loss in Table 4-8.",Not itemised

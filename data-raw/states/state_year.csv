@@ -1,0 +1,38 @@
+state,region,used_million_units,own_solar,own_wind,own_other_res,shared_solar,shared_wind
+Andaman and Nicobar Islands,,,16.9,0.0,13.7,0.0,0.0
+Andhra Pradesh,Southern,81197,4165.1,8902.9,924.6,4608.0,0.0
+Arunachal Pradesh,North-Eastern,1194,2.4,0.0,0.3,0.0,0.0
+Assam,North-Eastern,13615,330.1,0.0,140.0,0.0,0.0
+Bihar,Eastern,47425,327.7,0.0,104.9,0.0,0.0
+Chandigarh,Northern,1879,7.9,0.0,0.0,0.0,0.0
+Chhattisgarh,Western,42925,1913.2,0.0,1714.9,0.0,0.0
+DVC,Eastern,24751,0.0,0.0,0.0,0.0,0.0
+Dadra and Nagar Haveli and Daman and Diu,Western,11182,20.2,0.0,12.6,0.0,0.0
+Delhi,Northern,38548,206.5,0.0,493.6,0.0,0.0
+Goa,Western,5449,57.1,0.0,8.1,0.0,0.0
+Gujarat,Western,156588,17570.3,15377.6,372.1,9809.4,18328.6
+Haryana,Northern,70427,1612.3,0.0,768.1,0.0,0.0
+Himachal Pradesh,Northern,13595,201.5,0.0,2693.8,0.0,0.0
+Jammu and Kashmir,Northern,20166,0.0,0.0,413.6,0.0,0.0
+Jharkhand,Eastern,15430,17.6,0.0,19.3,0.0,0.0
+Karnataka,Southern,95780,11258.0,15440.9,6214.6,6665.8,3363.8
+Kerala,Southern,31154,2420.5,130.3,1050.3,0.0,0.0
+Ladakh,,,0,0,0,0,0
+Lakshadweep,,,0.1,0.0,0.0,0.0,0.0
+Madhya Pradesh,Western,103696,3894.4,4706.7,710.4,4182.6,0.0
+Maharashtra,Western,202854,10296.8,8578.5,4458.6,256.1,32.1
+Manipur,North-Eastern,1176,8.6,0.0,0.0,0.0,0.0
+Meghalaya,North-Eastern,2095,0.0,0.0,159.9,0.0,0.0
+Mizoram,North-Eastern,754,29.3,0.0,25.5,0.0,0.0
+Nagaland,North-Eastern,996,0.0,0.0,97.9,0.0,0.0
+Odisha,Eastern,44193,909.3,0.0,706.6,0.0,0.0
+Puducherry,Southern,3504,12.2,0.0,0.0,0.0,0.0
+Punjab,Northern,75308,1361.9,0.0,1376.9,0.0,0.0
+Rajasthan,Northern,110657,13096.9,4574.1,783.6,46824.3,2771.1
+Sikkim,Eastern,554,0.0,0.0,12.3,0.0,0.0
+Tamil Nadu,Southern,132317,18747.3,16109.8,501.6,943.7,8091.0
+Telangana,Southern,87266,6444.2,292.5,509.4,476.4,0.0
+Tripura,North-Eastern,1903,9.0,0.0,0.0,0.0,0.0
+Uttar Pradesh,Northern,163475,5302.7,0.0,2593.3,0.0,0.0
+Uttarakhand,Northern,16475,331.8,0.0,601.9,0.0,0.0
+West Bengal,Eastern,72906,418.5,0.0,1646.3,0.0,0.0

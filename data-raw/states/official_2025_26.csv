@@ -1,0 +1,37 @@
+state,region,energy_supplied,solar,wind,bio,small_hydro
+Chandigarh,Northern,1879,7.94,0,0,0
+Delhi,Northern,38548,206.53,0,493.58,0
+Haryana,Northern,70427,1612.32,0,528.39,239.74
+Himachal Pradesh,Northern,13595,201.53,0,0,2693.75
+Jammu and Kashmir,Northern,20166,0,0,0,413.60
+Punjab,Northern,75308,1361.90,0,929.69,447.23
+Rajasthan,Northern,110657,59921.18,7345.17,777.10,6.52
+Uttar Pradesh,Northern,163475,5302.73,0,2505.77,87.55
+Uttarakhand,Northern,16475,331.80,0,248.52,353.40
+Chhattisgarh,Western,42925,1913.17,0,1469.91,244.97
+Gujarat,Western,156588,27379.65,33706.20,175.56,196.59
+Madhya Pradesh,Western,103696,8076.98,4706.66,195.57,514.87
+Maharashtra,Western,202854,10552.84,8610.62,3524.08,934.52
+Dadra and Nagar Haveli and Daman and Diu,Western,11182,20.18,0,12.64,0
+Goa,Western,5449,57.11,0,8.14,0
+Andhra Pradesh,Southern,81197,8773.06,8902.94,486.13,438.46
+Telangana,Southern,87266,6920.53,292.46,423.76,85.62
+Karnataka,Southern,95780,17923.81,18804.62,3414.10,2800.48
+Kerala,Southern,31154,2420.50,130.33,97.37,952.97
+Tamil Nadu,Southern,132317,19690.99,24200.81,194.01,307.56
+Puducherry,Southern,3504,12.24,0,0,0
+Lakshadweep,,73,0.09,0,0,0
+Bihar,Eastern,47425,327.71,0,81.50,23.44
+DVC,Eastern,24751,0,0,0,0
+Jharkhand,Eastern,15430,17.64,0,0,19.29
+Odisha,Eastern,44193,909.33,0,86.53,620.05
+West Bengal,Eastern,72906,418.49,0,1461.93,184.40
+Sikkim,Eastern,554,0,0,0,12.35
+Andaman and Nicobar Islands,,403,16.92,0,0,13.72
+Arunachal Pradesh,North-Eastern,1194,2.37,0,0,0.34
+Assam,North-Eastern,13615,330.12,0,0.59,139.39
+Manipur,North-Eastern,1176,8.60,0,0,0
+Meghalaya,North-Eastern,2095,0,0,0,159.90
+Mizoram,North-Eastern,754,29.31,0,0,25.51
+Nagaland,North-Eastern,996,0,0,0,97.90
+Tripura,North-Eastern,1903,8.97,0,0,0

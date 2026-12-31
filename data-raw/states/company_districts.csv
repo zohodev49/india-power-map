@@ -1,0 +1,38 @@
+state,company,districts,source
+Gujarat,UGVCL,Ahmedabad|Gandhinagar|Mahesana|Patan|Banas Kantha|Sabar Kantha|Arvalli,"General knowledge, not checked"
+Gujarat,MGVCL,Vadodara|Anand|Kheda|Panch Mahals|Dohad|Mahisagar|Chhotaudepur,"General knowledge, not checked"
+Gujarat,DGVCL,Surat|Bharuch|Navsari|Valsad|Dang|Tapi|Narmada,"General knowledge, not checked"
+Gujarat,PGVCL,Rajkot|Jamnagar|Junagadh|Porbandar|Bhavnagar|Amreli|Kachchh|Surendranagar|Morbi|Botad|Gir Somnath|Devbhumi Dwarka,"General knowledge, not checked"
+Andhra Pradesh,APEPDCL,Srikakulam|Alluri Sitharama Raju|Vizianagaram|Parvathipuram Manyam|Visakhapatanam|Anakapalli|Kakinada|East Godavari|Konaseema|Eluru|West Godavari,https://www.wikipedia.org/wiki/Andhra_Pradesh_Eastern_Power_Distribution_Company_Limited
+Andhra Pradesh,APCPDCL,Guntur|Bapatla|Palnadu|Krishna|NTR|Prakasam,https://www.wikipedia.com/wiki/Andhra_Pradesh_Central_Power_Distribution_Company
+Andhra Pradesh,APSPDCL,Tirupati|Chittoor|Annamayya|Y.S.R.|Anantapur|Sri Sathya Sai|Kurnool|Nandyal|SPSR Nellore,https://www.wikipedia.com/wiki/APSPDCL
+Bihar,SBPDCL,Patna|Nalanda|Gaya|Bhagalpur|Lakhisarai|Jehanabad|Aurangabad|Buxar|Bhojpur|Rohtas|Arwal|Munger|Banka|Nawada|Sheikhpura|Jamui|Kaimur (Bhabua),https://en.wikipedia.org/wiki/South_Bihar_Power_Distribution_Company_Limited
+Bihar,NBPDCL,*,The other 21 districts: https://en.wikipedia.com/wiki/North_Bihar_Power_Distribution_Company_Limited
+Haryana,UHBVN,Ambala|Panchkula|Yamunanagar|Kurukshetra|Karnal|Kaithal|Panipat|Sonipat|Rohtak|Jhajjar,https://www.wikipedia.org/wiki/Uttar_Haryana_Bijli_Vitran_Nigam (which still lists Jind)
+Haryana,DHBVN,Hisar|Sirsa|Fatehabad|Jind|Bhiwani|Charki Dadri|Gurugram|Faridabad|Palwal|Rewari|Mahendragarh|Nuh,12 districts including Jind: https://en.wikipedia.org/wiki/Dakshin_Haryana_Bijli_Vitran_Nigam
+Jammu and Kashmir,JPDCL,Doda|Jammu|Kathua|Kishtwar|Poonch|Rajouri|Ramban|Reasi|Samba|Udhampur,"General knowledge, not checked"
+Jammu and Kashmir,KPDCL,Anantnag|Bandipora|Baramulla|Budgam|Ganderbal|Kulgam|Kupwara|Pulwama|Shopian|Srinagar,"General knowledge, not checked"
+Jharkhand,JBVNL,*,Licence list: https://www.jreda.com/Content/getHeadersMenuContents/84
+Karnataka,BESCOM,Bengaluru Urban|Bengaluru Rural|Kolar|Tumakuru|Ramanagara|Chikkaballapura|Chitradurga|Davangere,https://en.wikipedia.org/wiki/Electricity_supply_companies_in_Karnataka
+Karnataka,MESCOM,Dakshina Kannada|Udupi|Chikkamagaluru|Shivamogga,same
+Karnataka,HESCOM,Dharwad|Gadag|Vijayapura|Bagalkot|Uttara Kannada|Haveri|Belagavi,same
+Karnataka,GESCOM,Ballari|Bidar|Kalaburagi|Koppal|Raichur|Yadgir|Vijaynagar,same
+Karnataka,CESC (Mysuru),Mysuru|Chamarajanagara|Hassan|Kodagu|Mandya,https://en.wikipedia.org/wiki/Chamundeshwari_Electricity_Supply_Corporation
+Madhya Pradesh,MP Poorv Kshetra,Jabalpur|Katni|Narsinghpur|Chhindwara|Seoni|Mandla|Balaghat|Dindori|Rewa|Satna|Sidhi|Singrauli|Shahdol|Anuppur|Umaria|Sagar|Damoh|Panna|Chhatarpur|Tikamgarh|Niwari,Divisions: https://future.indiankanoon.org/doc/66495235/ (districts in each division: general knowledge)
+Madhya Pradesh,MP Madhya Kshetra,Bhopal|Raisen|Rajgarh|Sehore|Vidisha|Betul|Harda|Hoshangabad|Bhind|Morena|Sheopur|Gwalior|Shivpuri|Guna|Ashoknagar|Datia,same
+Madhya Pradesh,MP Paschim Kshetra,Indore|Dhar|Jhabua|Alirajpur|Khargone|Barwani|East Nimar|Burhanpur|Ujjain|Dewas|Shajapur|Agar Malwa|Ratlam|Mandsaur|Neemuch,same
+Maharashtra,MSEDCL (Mahavitaran),*,All of the state outside the areas in company_pincodes.csv
+Odisha,TPCODL,Anugul|Cuttack|Dhenkanal|Jagatsinghapur|Kendrapara|Khordha|Nayagarh|Puri,https://oredaodisha.com/wp-content/uploads/2026/02/Updated-feasible-capacity-for-RESCO-E-tender-Notice-No-931-dated-27.02.2026.pdf
+Odisha,TPNODL,Baleshwar|Bhadrak|Jajapur|Kendujhar|Mayurbhanj,https://www.tpnodl.com/Editor_UploadedDocuments/Content/TPNODL_Corporate_Brochure_1.pdf
+Odisha,TPSODL,Ganjam|Gajapati|Kandhamal|Boudh|Rayagada|Koraput|Nabarangpur|Malkangiri,https://tpsouthernodisha.com/Editor_UploadedDocuments/Content/RTI_Eng_Manual16.09.2025.pdf
+Odisha,TPWODL,Bargarh|Balangir|Deogarh|Jharsuguda|Kalahandi|Nuapada|Sambalpur|Sonepur|Sundargarh,https://www.wikipedia.org/wiki/Western_Electricity_Supply_Company_of_Odisha
+Rajasthan,JVVNL (Jaipur),Jaipur|Dausa|Alwar|Bharatpur|Dholpur|Kota|Bundi|Baran|Tonk|Jhalawar|Karauli|Sawai Madhopur,https://cuts-ccier.org/pdf/cbec-introduction-power-sector-in-rajasthan.pdf
+Rajasthan,AVVNL (Ajmer),Ajmer|Bhilwara|Nagaur|Sikar|Jhunjhunu|Udaipur|Rajsamand|Pratapgarh|Chittorgarh|Banswara|Dungarpur,https://powerline.net.in/2021/03/06/avvnl-2/
+Rajasthan,JdVVNL (Jodhpur),Jodhpur|Bikaner|Pali|Sirohi|Churu|Barmer|Jaisalmer|Jalore|Ganganagar|Hanumangarh,https://www.scribd.com/document/557804170/ADVERTISEMENT-TH-III
+Telangana,TGSPDCL,Mahabubnagar|Narayanpet|Nalgonda|Yadadri Bhuvanagiri|Suryapet|Siddipet|Medchal Malkajgiri|Wanaparthy|Nagarkurnool|Jogulamba Gadwal|Sangareddy|Medak|Hyderabad|Vikarabad|Ranga Reddy,https://webportal.tgsouthernpower.org/CGRF/Home.jsp
+Telangana,TGNPDCL,*,The other 18 districts: https://www.wikipedia.org/wiki/TSNPDCL
+Uttar Pradesh,PVVNL,Meerut|Baghpat|Ghaziabad|Gautam Buddha Nagar|Bulandshahr|Hapur|Muzaffarnagar|Saharanpur|Shamli|Bijnor|Amroha|Moradabad|Sambhal|Rampur,https://pvvnl.org/
+Uttar Pradesh,MVVNL,Budaun|Bareilly|Pilibhit|Shahjahanpur|Kheri|Hardoi|Sitapur|Unnao|Bahraich|Shravasti|Balrampur|Gonda|Barabanki|Rae Bareli|Ayodhya|Sultanpur|Ambedkar Nagar|Lucknow|Amethi,https://mvvnl.in/
+Uttar Pradesh,DVVNL,Agra|Mathura|Mainpuri|Aligarh|Hathras|Etawah|Etah|Farrukhabad|Firozabad|Kanpur Nagar|Kanpur Dehat|Banda|Jhansi|Kannauj|Auraiya|Jalaun|Hamirpur|Mahoba|Lalitpur|Chitrakoot|Kasganj,https://dvvnl.org/AboutUs.aspx
+Uttar Pradesh,PuVVNL,*,The other 21 districts
+West Bengal,WBSEDCL,*,All of the state outside the areas in company_pincodes.csv

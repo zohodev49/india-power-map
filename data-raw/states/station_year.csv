@@ -1,0 +1,466 @@
+station,state,region,sector,fuel,capacity_mw,million_units,plant_id
+VINDHYACHAL STPS,Madhya Pradesh,Western,central,coal,4760.0,32828.7,vindhyachal-stps
+SASAN UMTPP,Madhya Pradesh,Western,pvt,coal,3960.0,30091.6,sasan-umtpp
+RIHAND STPS,Uttar Pradesh,Northern,central,coal,3000.0,21685.7,rihand-stps
+SIPAT STPS,Chhattisgarh,Western,central,coal,2980.0,21457.4,sipat-stps
+ADANI POWER LIMITED TIRODA TPP,Maharashtra,Western,pvt,coal,3300.0,20821.3,adani-power-limited-tiroda-tpp
+TALCHER STPS,Odisha,Eastern,central,coal,3000.0,20812.0,talcher-stps
+KORBA STPS,Chhattisgarh,Western,central,coal,2600.0,19977.1,korba-stps
+TAMNAR TPP,Chhattisgarh,Western,pvt,coal,2400.0,18409.7,tamnar-tpp
+ANPARA TPS,Uttar Pradesh,Northern,state,coal,2630.0,18202.2,anpara-tps
+BARH STPS,Bihar,Eastern,central,coal,3300.0,17642.8,barh-stps
+KAHALGAON TPS,Bihar,Eastern,central,coal,2340.0,15678.7,kahalgaon-tps
+MEJIA TPS,West Bengal,Eastern,central,coal,2340.0,14723.4,mejia-tps
+CHANDRAPUR(MAHARASHTRA) STPS,Maharashtra,Western,state,coal,2920.0,14478.0,chandrapur-maharashtra-stps
+MAUDA TPS,Maharashtra,Western,central,coal,2320.0,14461.6,mauda-tps
+KUDANKULAM,Tamil Nadu,Southern,central,nuclear,2000.0,14271.7,kudankulam
+Dr. N.TATA RAO TPS,Andhra Pradesh,Southern,state,coal,2560.0,14109.9,dr-n-tata-rao-tps
+SINGRAULI STPS,Uttar Pradesh,Northern,central,coal,2000.0,13897.4,singrauli-stps
+RAMAGUNDEM STPS,Telangana,Southern,central,coal,2600.0,13755.9,ramagundem-stps
+SHREE SINGAJI TPP,Madhya Pradesh,Western,state,coal,2520.0,13607.0,shree-singaji-tpp
+ADANI POWER LIMITED MUNDRA TPP - I & II,Gujarat,Western,pvt,coal,2640.0,13427.2,adani-power-limited-mundra-tpp-iii
+NABINAGAR STPP,Bihar,Eastern,central,coal,1980.0,12935.9,nabinagar-stpp
+PRAYAGRAJ TPP,Uttar Pradesh,Northern,pvt,coal,1980.0,12868.7,prayagraj-tpp
+KORADI TPS,Maharashtra,Western,state,coal,2190.0,12774.1,koradi-tps
+KAKRAPARA,Gujarat,Western,central,nuclear,1840.0,12771.1,kakrapara
+IB VALLEY TPS,Odisha,Eastern,state,coal,1740.0,12526.9,ib-valley-tps
+NORTH KARANPURA TPP,Jharkhand,Eastern,central,coal,1980.0,12519.1,north-karanpura-tpp
+JSW Mahanadi Power Company Limited,Chhattisgarh,Western,pvt,coal,1800.0,12310.7,jsw-mahanadi-power-company-limited
+FARAKKA STPS,West Bengal,Eastern,central,coal,2100.0,12239.9,farakka-stps
+LARA TPP,Chhattisgarh,Western,central,coal,1600.0,12182.7,lara-tpp
+ADANI POWER LIMITED MUNDRA TPP - III,Gujarat,Western,pvt,coal,1980.0,12103.5,adani-power-limited-mundra-tpp-iii
+DAMODARAM SANJEEVAIAH TPS,Andhra Pradesh,Southern,state,coal,2400.0,12007.1,damodaram-sanjeevaiah-tps
+LALITPUR TPS,Uttar Pradesh,Northern,pvt,coal,1980.0,11862.7,lalitpur-tps
+SAGARDIGHI TPS,West Bengal,Eastern,state,coal,1600.0,11849.1,sagardighi-tps
+DARLIPALI STPS,Odisha,Eastern,central,coal,1600.0,11616.3,darlipali-stps
+SIMHADRI,Andhra Pradesh,Southern,central,coal,2000.0,11274.5,simhadri
+RAJASTHAN A.P.S.,Rajasthan,Northern,central,nuclear,1780.0,10868.0,rajasthan-a-p-s
+TALWANDI SABO TPP,Punjab,Northern,pvt,coal,1980.0,10607.4,talwandi-sabo-tpp
+AKALTARA TPS,Chhattisgarh,Western,pvt,coal,1800.0,10349.3,
+NIGRI TPP,Madhya Pradesh,Western,pvt,coal,1320.0,10267.5,nigri-tpp
+KUDGI STPP,Karnataka,Southern,central,coal,2400.0,10069.1,kudgi-stpp
+OBRA TPS,Uttar Pradesh,Northern,state,coal,2320.0,10055.8,obra-tps
+AMRAVATI TPS,Maharashtra,Western,pvt,coal,1350.0,9709.0,amravati-tps
+RAJPURA TPP,Punjab,Northern,pvt,coal,1400.0,9677.7,rajpura-tpp
+SGPL TPP,Andhra Pradesh,Southern,pvt,coal,1320.0,9578.9,sgpl-tpp
+TELANGANA STPP PH-1,Telangana,Southern,central,coal,1600.0,9487.0,telangana-stpp-ph-1
+BHUSAWAL TPS,Maharashtra,Western,state,coal,1870.0,9345.0,bhusawal-tps
+GADARWARA TPP,Madhya Pradesh,Western,central,coal,1600.0,9255.1,gadarwara-tpp
+DERANG TPP,Odisha,Eastern,pvt,coal,1200.0,9194.8,derang-tpp
+TANDA TPS,Uttar Pradesh,Northern,central,coal,1760.0,9124.6,tanda-tps
+UNCHAHAR TPS,Uttar Pradesh,Northern,central,coal,1550.0,9054.2,unchahar-tps
+BARADARHA TPS,Chhattisgarh,Western,pvt,coal,1200.0,8965.2,baradarha-tps
+DADRI (NCTPP),Uttar Pradesh,Northern,central,coal,1820.0,8773.7,dadri-nctpp
+BELLARY TPS,Karnataka,Southern,state,coal,1700.0,8671.7,bellary-tps
+ADANI POWER LIMITED RAIPUR TPP,Chhattisgarh,Western,pvt,coal,1370.0,8623.1,adani-power-limited-raipur-tpp
+ANUPPUR TPP,Madhya Pradesh,Western,pvt,coal,1250.0,8543.3,anuppur-tpp
+KORBA-WEST TPS,Chhattisgarh,Western,state,coal,1340.0,8486.3,korba-west-tps
+RAYALASEEMA TPS,Andhra Pradesh,Southern,state,coal,1650.0,8319.8,rayalaseema-tps
+BAKRESWAR TPS,West Bengal,Eastern,state,coal,1050.0,8275.6,bakreswar-tps
+UCHPINDA TPP,Chhattisgarh,Western,pvt,coal,1440.0,8269.5,uchpinda-tpp
+ADANI POWER LIMITED KAWAI TPP,Rajasthan,Northern,pvt,coal,1320.0,8258.0,adani-power-limited-kawai-tpp
+ANPARA C TPS,Uttar Pradesh,Northern,pvt,coal,1200.0,8255.9,anpara-c-tps
+PAINAMPURAM TPP,Andhra Pradesh,Southern,pvt,coal,1320.0,8180.9,painampuram-tpp
+MAHAN TPP,Madhya Pradesh,Western,pvt,coal,1200.0,8131.4,mahan-tpp
+VALLUR TPP,Tamil Nadu,Southern,central,coal,1500.0,7991.3,ntecl-vallur
+RAICHUR TPS,Karnataka,Southern,state,coal,1720.0,7968.2,raichur-tps
+KAMALANGA TPS,Odisha,Eastern,pvt,coal,1050.0,7961.6,kamalanga-tps
+KHAPARKHEDA TPS,Maharashtra,Western,state,coal,1340.0,7821.5,khaparkheda-tps
+SANJAY GANDHI TPS,Madhya Pradesh,Western,state,coal,1340.0,7814.2,sanjay-gandhi-tps
+OP JINDAL TPS,Chhattisgarh,Western,pvt,coal,1000.0,7759.4,op-jindal-tps
+MEJA STPP,Uttar Pradesh,Northern,central,coal,1320.0,7745.9,meja-stpp
+SINGARENI TPP,Telangana,Southern,state,coal,1200.0,7577.7,singareni-tpp
+NATHPA JHAKRI HPS,Himachal Pradesh,Northern,central,hydro,1500.0,7505.7,nathpa-jhakri-hps
+WANAKBORI TPS,Gujarat,Western,state,coal,2270.0,7473.7,wanakbori-tps
+INDIRA GANDHI STPP,Haryana,Northern,central,coal,1500.0,7416.1,indira-gandhi-stpp
+TARAPUR,Maharashtra,Western,central,nuclear,1400.0,7397.0,tarapur
+KAKATIYA TPS,Telangana,Southern,state,coal,1100.0,7363.7,kakatiya-tps
+SURATGARH STPS,Rajasthan,Northern,state,coal,1320.0,7233.1,suratgarh-stps
+KHARGONE STPP,Madhya Pradesh,Western,central,coal,1320.0,7188.9,khargone-stpp
+KOTA TPS,Rajasthan,Northern,state,coal,1240.0,7168.7,kota-tps
+MAHATMA GANDHI TPS,Haryana,Northern,pvt,coal,1320.0,7099.7,mahatma-gandhi-tps
+ROSA TPP Ph-I,Uttar Pradesh,Northern,pvt,coal,1200.0,6952.4,rosa-tpp-ph-i
+RAGHUNATHPUR TPP,West Bengal,Eastern,central,coal,1200.0,6907.6,raghunathpur-tpp
+MAITHON RB TPP,Jharkhand,Eastern,pvt,coal,1050.0,6894.5,maithon-rb-tpp
+SOLAPUR STPS,Maharashtra,Western,central,coal,1320.0,6630.8,solapur-stps
+KALISINDH TPS,Rajasthan,Northern,state,coal,1200.0,6562.5,kalisindh-tps
+MARWA TPS,Chhattisgarh,Western,state,coal,1000.0,6549.4,marwa-tps
+KHURJA TPP,Uttar Pradesh,Northern,central,coal,1320.0,6462.5,khurja-tpp
+MUNDRA UMTPP,Gujarat,Western,pvt,coal,4000.0,6414.0,mundra-umtpp
+JALIPA KAPURDI TPP,Rajasthan,Northern,pvt,coal,1080.0,6385.1,jalipa-kapurdi-tpp
+DURGAPUR STEEL TPS,West Bengal,Eastern,central,coal,1000.0,6268.4,durgapur-steel-tps
+CHHABRA-II TPP,Rajasthan,Northern,state,coal,1320.0,6138.9,chhabra-ii-tpp
+KODARMA TPP,Jharkhand,Eastern,central,coal,1000.0,6101.2,kodarma-tpp
+NABINAGAR TPP,Bihar,Eastern,central,coal,1000.0,6090.4,nabinagar-tpp
+SALAYA TPP,Gujarat,Western,pvt,coal,1200.0,5964.2,salaya-tpp
+NEYVELI TPS-II,Tamil Nadu,Southern,central,coal,1470.0,5897.4,neyveli-tps-2
+YADADRI TPS,Telangana,Southern,state,coal,2400.0,5800.6,yadadri-tps
+SURATGARH TPS,Rajasthan,Northern,state,coal,1500.0,5776.2,suratgarh-tps
+KAIGA,Karnataka,Southern,central,nuclear,880.0,5746.9,kaiga
+SHARAVATHI HPS,Karnataka,Southern,state,hydro,1035.0,5642.5,sharavathi-hps
+GH TPS (LEH.MOH.),Punjab,Northern,state,coal,920.0,5617.0,
+VIZAG TPP,Andhra Pradesh,Southern,pvt,coal,1040.0,5489.5,vizag-tpp
+BHADRADRI TPP,Telangana,Southern,state,coal,1080.0,5479.6,bhadradri-tpp
+ADANI POWER LIMITED UDUPI TPP,Karnataka,Southern,pvt,coal,1200.0,5450.7,adani-power-limited-udupi-tpp
+NEYVELI NEW TPP,Tamil Nadu,Southern,central,coal,1000.0,5431.9,neyveli-new-tps
+KOLAGHAT TPS,West Bengal,Eastern,state,coal,840.0,5423.6,kolaghat-tps
+ITPCL TPP,Tamil Nadu,Southern,pvt,coal,1200.0,5395.7,itpcl-cuddalore
+BUDGE BUDGE TPS,West Bengal,Eastern,pvt,coal,750.0,5368.1,budge-budge-tps
+NTPL TUTICORIN TPP,Tamil Nadu,Southern,central,coal,1000.0,5278.3,ntpl-tuticorin
+UKAI TPS,Gujarat,Western,state,coal,1110.0,5219.8,ukai-tps
+MUTHIARA TPP,Tamil Nadu,Southern,pvt,coal,1200.0,5070.7,mutiara-coastal-energen
+YERMARUS TPP,Karnataka,Southern,state,coal,1600.0,5059.6,yermarus-tpp
+HALDIA TPP,West Bengal,Eastern,pvt,coal,600.0,4986.0,haldia-tpp
+NORTH CHENNAI TPS STAGE 2,Tamil Nadu,Southern,state,coal,1200.0,4858.4,nctps-2
+METTUR TPS,Tamil Nadu,Southern,state,coal,840.0,4822.1,mettur-tps-1
+KARCHAM WANGTOO HPS,Himachal Pradesh,Northern,pvt,hydro,1045.0,4691.6,karcham-wangtoo-hps
+KOTHAGUDEM TPS (NEW),Telangana,Southern,state,coal,1000.0,4634.2,kothagudem-tps-new
+NORTH CHENNAI TPS,Tamil Nadu,Southern,state,coal,1830.0,4624.7,
+GHATAMPUR TPP,Uttar Pradesh,Northern,central,coal,1320.0,4467.9,ghatampur-tpp
+GMR WARORA TPS,Maharashtra,Western,pvt,coal,600.0,4460.8,gmr-warora-tps
+PARICHHA TPS,Uttar Pradesh,Northern,state,coal,920.0,4457.4,parichha-tps
+MANGDECHHU,Bhutan,Import,unknown,import,0.0,4452.7,
+DHARIWAL TPP,Maharashtra,Western,pvt,coal,600.0,4359.9,dhariwal-tpp
+HARDUAGANJ TPS,Uttar Pradesh,Northern,state,coal,1265.0,4336.7,harduaganj-tps
+KOTHAGUDEM TPS (STAGE-7),Telangana,Southern,state,coal,800.0,4326.5,kothagudem-tps-stage-7
+BONGAIGAON TPP,Assam,North-Eastern,central,coal,750.0,4294.9,bongaigaon-tpp
+RAJIV GANDHI TPS,Haryana,Northern,state,coal,1200.0,4284.1,rajiv-gandhi-tps
+BINJKOTE TPP,Chhattisgarh,Western,pvt,coal,600.0,4152.4,binjkote-tpp
+PATHADI TPP,Chhattisgarh,Western,pvt,coal,600.0,4151.0,pathadi-tpp
+ROPAR TPS,Punjab,Northern,state,coal,840.0,4121.4,ropar-tps
+JSW Energy Utkal Limited,Odisha,Eastern,pvt,coal,700.0,4089.7,jsw-energy-utkal-limited
+BALCO TPS,Chhattisgarh,Western,pvt,coal,600.0,4024.1,balco-tps
+INDIRA SAGAR HPS,Madhya Pradesh,Western,central,hydro,1000.0,4019.1,indira-sagar-hps
+NAWAPARA TPP,Chhattisgarh,Western,pvt,coal,600.0,3984.2,nawapara-tpp
+DSPM TPS,Chhattisgarh,Western,state,coal,500.0,3981.3,dspm-tps
+SEIONI TPP,Madhya Pradesh,Western,central,coal,600.0,3907.7,seioni-tpp
+S SAROVAR RBPH HPS,Gujarat,Western,state,hydro,1200.0,3888.0,s-sarovar-rbph-hps
+SANTALDIH TPS,West Bengal,Eastern,state,coal,500.0,3884.7,santaldih-tps
+TRIPURA CCPP,Tripura,North-Eastern,central,gas,726.6,3872.2,tripura-ccpp
+KALINADI HPS,Karnataka,Southern,state,hydro,900.0,3845.4,kalinadi-hps
+ADANI POWER LIMITED RAIGARH TPP,Chhattisgarh,Western,pvt,coal,600.0,3837.9,adani-power-limited-raigarh-tpp
+TUTICORIN TPS,Tamil Nadu,Southern,state,coal,1050.0,3823.9,ttps
+WARDHA WARORA TPP,Maharashtra,Western,pvt,coal,540.0,3732.5,wardha-warora-tpp
+TROMBAY TPS,Maharashtra,Western,pvt,coal,750.0,3725.2,trombay-tps
+TORANGALLU TPS(SBU-II),Karnataka,Southern,pvt,coal,600.0,3616.1,torangallu-tps-sbu-ii
+KOLDAM,Himachal Pradesh,Northern,central,hydro,800.0,3613.8,koldam
+BHILAI TPS,Chhattisgarh,Western,central,coal,500.0,3577.5,bhilai-tps
+MAHADEV PRASAD STPP,Jharkhand,Eastern,pvt,coal,540.0,3561.6,mahadev-prasad-stpp
+D.P.L. TPS,West Bengal,Eastern,state,coal,550.0,3529.4,d-p-l-tps
+IDUKKI HPS,Kerala,Southern,state,hydro,780.0,3529.0,idukki-hps
+TEHRI ST-1 HPS,Uttarakhand,Northern,central,hydro,1000.0,3510.6,tehri-st-1-hps
+SATPURA TPS,Madhya Pradesh,Western,state,coal,500.0,3401.9,satpura-tps
+BARAUNI TPS,Bihar,Eastern,central,coal,500.0,3392.0,barauni-tps
+PANIPAT TPS,Haryana,Northern,state,coal,710.0,3344.0,panipat-tps
+YAMUNA NAGAR TPS,Haryana,Northern,state,coal,600.0,3298.6,yamuna-nagar-tps
+BINA TPS,Madhya Pradesh,Western,pvt,coal,500.0,3291.2,bina-tps
+CHHABRA-I PH-2 TPP,Rajasthan,Northern,state,coal,500.0,3258.8,chhabra-i-ph-2-tpp
+SALAL HPS,Jammu and Kashmir,Northern,central,hydro,690.0,3242.1,salal-hps
+SURAT LIG. TPS,Gujarat,Western,pvt,coal,500.0,3185.8,surat-lig-tps
+BHAKRA RIGHT HPS,Himachal Pradesh,Northern,central,hydro,785.0,3134.5,bhakra-right-hps
+CHANDRAPURA(DVC) TPS,Jharkhand,Eastern,central,coal,500.0,3125.3,chandrapura-dvc-tps
+PARLI TPS,Maharashtra,Western,state,coal,750.0,3100.5,parli-tps
+NORTH CHENNAI TPS STAGE 1,Tamil Nadu,Southern,state,coal,630.0,2970.6,nctps-1
+CHHABRA-I PH-1 TPP,Rajasthan,Northern,state,coal,500.0,2897.3,chhabra-i-ph-1-tpp
+KAMENG HPS,Arunachal Pradesh,North-Eastern,central,hydro,600.0,2873.6,kameng-hps
+DAHANU TPS,Maharashtra,Western,pvt,coal,500.0,2870.0,dahanu-tps
+TUTICORIN TPP ST-IV,Tamil Nadu,Southern,pvt,coal,525.0,2865.7,sepc-tuticorin
+PARAS TPS,Maharashtra,Western,state,coal,500.0,2852.7,paras-tps
+VEDANTA TPP,Odisha,Eastern,pvt,coal,600.0,2801.9,vedanta-tpp
+NASIK TPS,Maharashtra,Western,state,coal,630.0,2784.5,nasik-tps
+METTUR TPS-II,Tamil Nadu,Southern,state,coal,600.0,2747.3,mettur-tps-2
+SRISAILAM LB HPS,Telangana,Southern,state,hydro,900.0,2727.6,srisailam-lb-hps
+SIMHAPURI TPS,Andhra Pradesh,Southern,pvt,coal,600.0,2727.3,simhapuri-tps
+SUGEN CCPP,Gujarat,Western,pvt,gas,1147.5,2712.5,sugen-ccpp
+URAN CCPP,Maharashtra,Western,state,gas,672.0,2711.9,uran-ccpp
+NARORA A.P.S.,Uttar Pradesh,Northern,central,nuclear,440.0,2685.3,narora-a-p-s
+BUTIBORI TPP,Maharashtra,Western,pvt,coal,600.0,2596.5,butibori-tpp
+BOKARO TPS `A` EXP,Jharkhand,Eastern,central,coal,500.0,2587.8,bokaro-tps-a-exp
+NAGARJUN SGR HPS,Telangana,Southern,state,hydro,815.5999999999999,2581.4,nagarjun-sgr-hps
+BHAKRA LEFT HPS,Himachal Pradesh,Northern,central,hydro,630.0,2554.6,bhakra-left-hps
+DEHAR HPS,Himachal Pradesh,Northern,central,hydro,990.0,2519.8,dehar-hps
+GOINDWAL SAHIB TPP,Punjab,Northern,state,coal,540.0,2502.6,goindwal-sahib-tpp
+MUZAFFARPUR TPS,Bihar,Eastern,central,coal,390.0,2482.6,muzaffarpur-tps
+Vedanta Ltd Chhattisgarh TPP,Chhattisgarh,Western,pvt,coal,600.0,2480.4,vedanta-ltd-chhattisgarh-tpp
+SABARMATI (D-F STATIONS),Gujarat,Western,pvt,coal,362.0,2470.9,sabarmati-d-f-stations
+BAGLIHAR HPS,Jammu and Kashmir,Northern,state,hydro,450.0,2416.0,baglihar-hps
+URI-I HPS,Jammu and Kashmir,Northern,central,hydro,480.0,2384.1,uri-i-hps
+JAWAHARPUR STPP,Uttar Pradesh,Northern,state,coal,1320.0,2308.7,jawaharpur-stpp
+PINNAPURAM HPS,Andhra Pradesh,Southern,pvt,hydro,1680.0,2267.7,pinnapuram-hps
+NEYVELI ( EXT) TPS,Tamil Nadu,Southern,central,coal,420.0,2169.9,neyveli-tps-1-expansion
+BANDAKHAR TPP,Chhattisgarh,Western,pvt,coal,300.0,2155.5,bandakhar-tpp
+CHAMERA-I HPS,Himachal Pradesh,Northern,central,hydro,540.0,2145.1,chamera-i-hps
+RAMPUR HPS,Himachal Pradesh,Northern,central,hydro,412.02000000000004,2108.2,rampur-hps
+PATRATU STPP,Jharkhand,Eastern,central,coal,800.0,2104.3,patratu-stpp
+TENUGHAT TPS,Jharkhand,Eastern,state,coal,420.0,2085.2,tenughat-tps
+SRISAILAM HPS,Andhra Pradesh,Southern,state,hydro,770.0,2063.4,srisailam-hps
+TORANGALLU TPS(SBU-I),Karnataka,Southern,pvt,coal,260.0,2031.7,torangallu-tps-sbu-i
+PANKI TPS EXT,Uttar Pradesh,Northern,state,coal,660.0,2014.5,panki-tps-ext
+OMKARESHWAR HPS,Madhya Pradesh,Western,central,hydro,520.0,2001.2,omkareshwar-hps
+BANDEL TPS,West Bengal,Eastern,state,coal,270.0,1958.3,bandel-tps
+OPG Power Generation Private Limited,Tamil Nadu,Southern,pvt,coal,414.0,1938.9,opg-gummidipoondi
+SHIRPUR TPP,Maharashtra,Western,pvt,coal,300.0,1878.5,shirpur-tpp
+PONG HPS,Himachal Pradesh,Northern,central,hydro,396.0,1870.2,pong-hps
+DULHASTI HPS,Jammu and Kashmir,Northern,central,hydro,390.0,1849.1,dulhasti-hps
+NEYVELI TPS-II EXP,Tamil Nadu,Southern,central,coal,500.0,1832.0,neyveli-tps-2-expansion
+SABARIGIRI HPS,Kerala,Southern,state,hydro,340.0,1828.7,sabarigiri-hps
+MEENAKSHI ENERGY LTD,Andhra Pradesh,Southern,pvt,coal,1000.0,1828.4,meenakshi-energy-ltd
+HIRANMAYE TPP,West Bengal,Eastern,pvt,coal,300.0,1805.0,hiranmaye-tpp
+UPPER INDRAVATI HPS,Odisha,Eastern,state,hydro,600.0,1758.6,upper-indravati-hps
+VISHNU PRAYAG HPS,Uttarakhand,Northern,pvt,hydro,400.0,1747.1,vishnu-prayag-hps
+BAGLIHAR II HPS,Jammu and Kashmir,Northern,state,hydro,450.0,1737.9,baglihar-ii-hps
+AMARKANTAK EXT TPS,Madhya Pradesh,Western,state,coal,210.0,1733.6,amarkantak-ext-tps
+BHAVNAGAR CFBC TPP,Gujarat,Western,state,coal,500.0,1715.0,bhavnagar-cfbc-tpp
+TALA,Bhutan,Import,unknown,import,0.0,1702.3,
+PARBATI-II HPS,Himachal Pradesh,Northern,central,hydro,800.0,1641.8,parbati-ii-hps
+KOYNA-IV HPS,Maharashtra,Western,state,hydro,1000.0,1617.5,koyna-iv-hps
+JOJOBERA TPS,Jharkhand,Eastern,pvt,coal,240.0,1616.8,jojobera-tps
+BARSINGSAR LIGNITE,Rajasthan,Northern,central,coal,250.0,1605.3,barsingsar-lignite
+VARAHI HPS,Karnataka,Southern,state,hydro,460.0,1601.4,varahi-hps
+PRAGATI CCGT-III,Delhi,Northern,state,gas,1500.0,1599.7,pragati-ccgt-iii
+BELA TPS,Maharashtra,Western,pvt,coal,270.0,1596.5,bela-tps
+KASAIPALLI TPP,Chhattisgarh,Western,pvt,coal,270.0,1559.1,kasaipalli-tpp
+KISHANGANGA HPS,Jammu and Kashmir,Northern,central,hydro,330.0,1550.5,kishanganga-hps
+RANJIT SAGAR HPS,Punjab,Northern,state,hydro,600.0,1524.2,ranjit-sagar-hps
+NEYVELI TPS(Z),Tamil Nadu,Southern,pvt,coal,250.0,1520.3,taqa-neyveli
+BALIMELA HPS,Odisha,Eastern,state,hydro,510.0,1489.9,balimela-hps
+SHRINAGAR HPS,Uttarakhand,Northern,pvt,hydro,330.0,1467.3,shrinagar-hps
+JSW RATNAGIRI TPP,Maharashtra,Western,pvt,coal,300.0,1439.1,jsw-ratnagiri-tpp
+MADRAS A.P.S.,Tamil Nadu,Southern,central,nuclear,440.0,1408.0,maps-kalpakkam
+URI-II HPS,Jammu and Kashmir,Northern,central,hydro,240.0,1386.5,uri-ii-hps
+KOTESHWAR HPS,Uttarakhand,Northern,central,hydro,400.0,1385.4,koteshwar-hps
+THAMMINAPATNAM TPS,Andhra Pradesh,Southern,pvt,coal,1000.0,1357.9,
+CHAMERA-II HPS,Himachal Pradesh,Northern,central,hydro,300.0,1355.3,chamera-ii-hps
+BASPA HPS,Himachal Pradesh,Northern,pvt,hydro,300.0,1325.8,baspa-hps
+SHREE CEMENT LTD TPS,Rajasthan,Northern,pvt,coal,344.0,1320.3,shree-cement-ltd-tps
+MANERI BHALI-II HPS,Uttarakhand,Northern,state,hydro,304.0,1274.2,maneri-bhali-ii-hps
+KATHALGURI CCPP,Assam,North-Eastern,central,gas,291.0,1244.0,kathalguri-ccpp
+PURULIA PSS HPS,West Bengal,Eastern,state,hydro,900.0,1233.4,purulia-pss-hps
+S SAROVAR CHPH HPS,Gujarat,Western,state,hydro,250.0,1233.1,s-sarovar-chph-hps
+TEHRI PSP,Uttarakhand,Northern,central,hydro,750.0,1204.6,tehri-psp
+BUXAR TPP,Bihar,Eastern,central,coal,660.0,1134.1,buxar-tpp
+DGEN MEGA CCPP,Gujarat,Western,pvt,gas,1200.0,1127.5,dgen-mega-ccpp
+GANDHI NAGAR TPS,Gujarat,Western,state,coal,630.0,1108.4,
+RANGANADI HPS,Arunachal Pradesh,North-Eastern,central,hydro,405.0,1078.2,ranganadi-hps
+TROMBAY CCPP,Maharashtra,Western,pvt,gas,180.0,1065.3,trombay-ccpp
+LOWER SILERU HPS,Andhra Pradesh,Southern,state,hydro,460.0,1064.0,lower-sileru-hps
+PARBATI-III HPS,Himachal Pradesh,Northern,central,hydro,520.0,1036.7,parbati-iii-hps
+RENGALI HPS,Odisha,Eastern,state,hydro,250.0,1033.1,rengali-hps
+DHAULI GANGA HPS,Uttarakhand,Northern,central,hydro,280.0,1031.8,dhauli-ganga-hps
+RIHAND HPS,Uttar Pradesh,Northern,state,hydro,300.0,1013.7,rihand-hps
+PRAGATI CCPP,Delhi,Northern,state,gas,330.4,963.5,pragati-ccpp
+CHUKHA,Bhutan,Import,unknown,import,0.0,943.0,
+HIRAKUD HPS,Odisha,Eastern,state,hydro,287.8,937.9,hirakud-hps
+UPPER KOLAB HPS,Odisha,Eastern,state,hydro,320.0,897.6,upper-kolab-hps
+KOPILI HPS,Assam,North-Eastern,central,hydro,200.0,870.3,kopili-hps
+RATNAGIRI CCPP,Maharashtra,Western,central,gas,1967.08,866.0,ratnagiri-ccpp
+UKAI HPS,Gujarat,Western,state,hydro,300.0,841.7,ukai-hps
+CHAMERA-III HPS,Himachal Pradesh,Northern,central,hydro,231.0,814.8,chamera-iii-hps
+CHIBRO (YAMUNA) HPS,Uttarakhand,Northern,state,hydro,240.0,799.4,chibro-yamuna-hps
+BANSAGAR TONS-I HPS,Madhya Pradesh,Western,state,hydro,315.0,779.3,bansagar-tons-i-hps
+KOYNA-I&II HPS,Maharashtra,Western,state,hydro,600.0,758.0,koyna-i-ii-hps
+ALMATTI DPH HPS,Karnataka,Southern,state,hydro,290.0,757.3,almatti-dph-hps
+MACHKUND HPS,Odisha,Eastern,state,hydro,114.75,751.1,machkund-hps
+PERIYAR HPS,Tamil Nadu,Southern,state,hydro,168.0,750.3,periyar
+NAMRUP CCPP,Assam,North-Eastern,state,gas,139.4,746.0,namrup-ccpp
+YELAHANKA CCPP,Karnataka,Southern,state,gas,370.04999999999995,732.4,yelahanka-ccpp
+KALINADI SUPA HPS,Karnataka,Southern,state,hydro,100.0,719.7,kalinadi-supa-hps
+BAJOLI HOLI HPS,Himachal Pradesh,Northern,pvt,hydro,180.0,705.3,bajoli-holi-hps
+BAIRA SIUL HPS,Himachal Pradesh,Northern,central,hydro,180.0,668.5,baira-siul-hps
+JOG HPS,Karnataka,Southern,state,hydro,139.2,645.0,jog-hps
+VALUTHUR CCPP,Tamil Nadu,Southern,state,gas,186.20000000000002,643.6,valuthur-gtps
+RAMGARH CCPP,Rajasthan,Northern,state,gas,273.5,643.6,ramgarh-ccpp
+GERUSUPPA HPS,Karnataka,Southern,state,hydro,240.0,643.4,gerusuppa-hps
+CHILLA HPS,Uttarakhand,Northern,state,hydro,144.0,641.4,chilla-hps
+KUNDAH-II HPS,Tamil Nadu,Southern,state,hydro,175.0,636.6,kundah-2
+LOWER PERIYAR HPS,Kerala,Southern,state,hydro,180.0,627.9,lower-periyar-hps
+TEESTA LOW DAM-IV HPS,West Bengal,Eastern,central,hydro,160.0,614.7,teesta-low-dam-iv-hps
+ALLAIN DUHANGAN HPS,Himachal Pradesh,Northern,pvt,hydro,192.0,609.5,allain-duhangan-hps
+NORTH CHENNAI TPS STAGE 3,Tamil Nadu,Southern,state,coal,800.0,604.2,nctps-3
+METTUR TUNNEL HPS,Tamil Nadu,Southern,state,hydro,200.0,601.7,mettur-tunnel
+KUTTALAM CCPP,Tamil Nadu,Southern,state,gas,100.0,600.4,kuttalam-gtps
+RATIJA TPS,Chhattisgarh,Western,pvt,coal,100.0,586.4,ratija-tps
+LOKTAK HPS,Manipur,North-Eastern,central,hydro,105.0,576.6,loktak-hps
+AGARTALA GT,Tripura,North-Eastern,central,gas,135.0,557.0,agartala-gt
+KOYNA-III HPS,Maharashtra,Western,state,hydro,320.0,555.2,koyna-i-ii-hps
+KOTLA HPS,Punjab,Northern,central,hydro,77.65,550.8,kotla-hps
+GANGUWAL HPS,Punjab,Northern,central,hydro,77.65,542.5,ganguwal-hps
+BARGI HPS,Madhya Pradesh,Western,state,hydro,90.0,535.6,bargi-hps
+SANJAY HPS,Himachal Pradesh,Northern,state,hydro,120.0,522.9,sanjay-hps
+NIWARI TPP,Madhya Pradesh,Western,pvt,coal,90.0,519.7,niwari-tpp
+LOWER JHELUM HPS,Jammu and Kashmir,Northern,state,hydro,105.0,516.8,lower-jhelum-hps
+MUKERIAN-I HPS,Punjab,Northern,state,hydro,45.0,512.4,mukerian-i-hps
+PRIYADARSHNI JURALA HPS,Telangana,Southern,state,hydro,234.0,510.8,priyadarshni-jurala-hps
+BHIRA HPS,Maharashtra,Western,pvt,hydro,150.0,506.6,bhira-hps
+LOWER JURALA HPS,Telangana,Southern,state,hydro,240.0,505.5,lower-jurala-hps
+SHANAN HPS,Himachal Pradesh,Northern,state,hydro,110.0,502.7,shanan-hps
+TANAKPUR HPS,Uttarakhand,Northern,central,hydro,94.19999999999999,496.1,tanakpur-hps
+DIKCHU HPS,Sikkim,Eastern,pvt,hydro,96.0,493.3,dikchu-hps
+LARJI HPS,Himachal Pradesh,Northern,state,hydro,126.0,489.7,larji-hps
+LAKWA REPLACEMENT POWER PROJECT,Assam,North-Eastern,state,gas,69.75500000000001,484.4,lakwa-replacement-power-project
+MANERI BHALI-I HPS,Uttarakhand,Northern,state,hydro,90.0,484.2,maneri-bhali-i-hps
+R P SAGAR HPS,Rajasthan,Northern,state,hydro,173.5,484.1,r-p-sagar-hps
+KADRA HPS,Karnataka,Southern,state,hydro,150.0,483.8,kadra-hps
+PUNATSANGCHHU-II,Bhutan,Import,unknown,import,0.0,479.8,
+LOWER SUBANSIRI HEP,Arunachal Pradesh,North-Eastern,central,hydro,750.0,478.6,
+SEWA-II HPS,Jammu and Kashmir,Northern,central,hydro,120.0,476.9,sewa-ii-hps
+KODASALI HPS,Karnataka,Southern,state,hydro,120.0,461.8,kodasali-hps
+MONARCHAK CCPP,Tripura,North-Eastern,central,gas,101.0,459.4,monarchak-ccpp
+UPPER SILERU HPS,Andhra Pradesh,Southern,state,hydro,240.0,452.1,upper-sileru-hps
+TASHIDING HPS,Sikkim,Eastern,pvt,hydro,97.0,451.2,tashiding-hps
+SIKKA REP. TPS,Gujarat,Western,state,coal,500.0,449.9,sikka-rep-tps
+CHUZACHEN HPS,Sikkim,Eastern,pvt,hydro,110.0,446.4,chuzachen-hps
+PYKARA ULTMATE HPS,Tamil Nadu,Southern,state,hydro,150.0,445.1,pushep
+JORETHANG LOOP,Sikkim,Eastern,pvt,hydro,96.0,442.8,jorethang-loop
+RONGNICHU HPS,Sikkim,Eastern,pvt,hydro,113.0,435.8,rongnichu-hps
+SINGOLI BHATWARI HPS,Uttarakhand,Northern,pvt,hydro,99.0,435.4,singoli-bhatwari-hps
+KARBI LANGPI HPS,Assam,North-Eastern,state,hydro,100.0,433.2,karbi-langpi-hps
+GANDHAR CCPP,Gujarat,Western,central,gas,657.3900000000001,430.4,gandhar-ccpp
+DADRI CCPP,Uttar Pradesh,Northern,central,gas,829.78,425.5,dadri-ccpp
+KAWAS CCPP,Gujarat,Western,central,gas,656.2,420.9,kawas-ccpp
+KADANA HPS,Gujarat,Western,state,hydro,240.0,413.9,kadana-hps
+IDAMALAYAR HPS,Kerala,Southern,state,hydro,75.0,413.0,idamalayar-hps
+MYNTDU(LESHKA) St-1 HPS,Meghalaya,North-Eastern,state,hydro,126.0,408.7,myntdu-leshka-st-1-hps
+KUTTIYADI ADDL EXTN,Kerala,Southern,state,hydro,100.0,402.7,kuttiyadi-addl-extn
+KUNDAH-III HPS,Tamil Nadu,Southern,state,hydro,180.0,401.9,kundah-3
+PARE,Arunachal Pradesh,North-Eastern,central,hydro,110.0,397.4,pare
+KUTEHR HPS,Himachal Pradesh,Northern,pvt,hydro,240.0,392.9,kutehr-hps
+UNOSUGEN CCPP,Gujarat,Western,pvt,gas,382.5,389.4,unosugen-ccpp
+SHOLAYAR HPS (TN),Tamil Nadu,Southern,state,hydro,84.0,388.2,sholayar-1
+KHODRI HPS,Uttarakhand,Northern,state,hydro,120.0,386.2,khodri-hps
+SVPL TPP,Chhattisgarh,Western,pvt,coal,63.0,385.3,svpl-tpp
+LAKWA GT,Assam,North-Eastern,state,gas,97.2,383.0,lakwa-gt
+SORANG HPS,Himachal Pradesh,Northern,pvt,hydro,100.0,376.0,sorang-hps
+BHIRA PSS HPS,Maharashtra,Western,pvt,hydro,150.0,373.6,bhira-pss-hps
+SOUTHERN REPL. TPS,West Bengal,Eastern,pvt,coal,135.0,369.8,southern-repl-tps
+JAWAHAR SAGAR HPS,Rajasthan,Northern,state,hydro,99.0,362.1,jawahar-sagar-hps
+AURAIYA CCPP,Uttar Pradesh,Northern,central,gas,663.3599999999999,358.9,auraiya-ccpp
+Maadurga Thermal Power Company Ltd.,Odisha,Eastern,pvt,coal,60.0,357.1,maadurga-thermal-power-company-ltd
+BHIVPURI HPS,Maharashtra,Western,pvt,hydro,75.0,353.1,bhivpuri-hps
+VYASI HPS,Uttarakhand,Northern,state,hydro,120.0,349.8,vyasi-hps
+UHL-III HPS,Himachal Pradesh,Northern,state,hydro,99.99,346.2,uhl-iii-hps
+PALLIVASAL EXTN HPS,Kerala,Southern,state,hydro,60.0,342.7,pallivasal-extn-hps
+HASDEOBANGO HPS,Chhattisgarh,Western,state,hydro,120.0,342.0,hasdeobango-hps
+OBRA HPS,Uttar Pradesh,Northern,state,hydro,99.0,334.4,obra-hps
+RANGIT HPS,Sikkim,Eastern,central,hydro,60.0,334.3,rangit-hps
+PULICHINTALA HPS,Telangana,Southern,state,hydro,120.0,327.1,pulichintala-hps
+RAMGANGA HPS,Uttarakhand,Northern,state,hydro,198.0,325.9,ramganga-hps
+I.P.CCPP,Delhi,Northern,state,gas,270.0,325.1,i-p-ccpp
+BARKHERA TPS,Uttar Pradesh,Northern,pvt,coal,90.0,321.1,barkhera-tps
+KUNDARKI TPS,Uttar Pradesh,Northern,pvt,coal,90.0,320.4,kundarki-tps
+PENCH HPS,Maharashtra,Western,state,hydro,160.0,320.4,pench-hps
+MAQSOODPUR TPS,Uttar Pradesh,Northern,pvt,coal,90.0,320.1,
+SRAVANTHI CCPP,Uttarakhand,Northern,pvt,gas,439.0,319.7,sravanthi-ccpp
+SAWRA KUDDU HPS,Himachal Pradesh,Northern,state,hydro,111.0,316.7,sawra-kuddu-hps
+KONDAPALLI EXTN CCPP,Andhra Pradesh,Southern,pvt,gas,366.0,311.5,kondapalli-extn-ccpp
+BASSI HPS,Himachal Pradesh,Northern,state,hydro,66.0,308.6,bassi-hps
+KHAMBARKHERA TPS,Uttar Pradesh,Northern,pvt,coal,90.0,308.3,khambarkhera-tps
+UTRAULA TPS,Uttar Pradesh,Northern,pvt,coal,90.0,307.9,utraula-tps
+KUTCH LIG. TPS,Gujarat,Western,state,coal,150.0,307.6,kutch-lig-tps
+UTRAN CCPP,Gujarat,Western,state,gas,374.0,305.8,utran-ccpp
+MALANA HPS,Himachal Pradesh,Northern,pvt,hydro,86.0,303.7,malana-hps
+KHARA HPS,Uttar Pradesh,Northern,state,hydro,72.0,300.9,khara-hps
+NAITWAR MORI HPS,Uttarakhand,Northern,central,hydro,60.0,300.1,naitwar-mori-hps
+KHOPOLI HPS,Maharashtra,Western,pvt,hydro,72.0,280.4,khopoli-hps
+CHIPLIMA HPS,Odisha,Eastern,state,hydro,72.0,278.1,chiplima-hps
+ANANDPUR SAHIB-II HPS,Punjab,Northern,state,hydro,67.0,277.2,anandpur-sahib-ii-hps
+SHOLAYAR HPS,Kerala,Southern,state,hydro,54.0,275.5,sholayar-hps
+SENGULAM HPS,Kerala,Southern,state,hydro,48.0,269.0,sengulam-hps
+AKRIMOTA LIG TPS,Gujarat,Western,state,coal,250.0,268.4,akrimota-lig-tps
+ANANDPUR SAHIB-I HPS,Punjab,Northern,state,hydro,67.0,267.9,anandpur-sahib-i-hps
+BUDHIL HPS,Himachal Pradesh,Northern,pvt,hydro,70.0,267.8,budhil-hps
+NARIAMANGLAM HPS,Kerala,Southern,state,hydro,52.650000000000006,266.7,nariamanglam-hps
+TUIRIAL HPS,Mizoram,North-Eastern,central,hydro,60.0,264.6,tuirial-hps
+KAKKAD HPS,Kerala,Southern,state,hydro,50.0,260.9,kakkad-hps
+NIMMO BAZGO HPS,Ladakh,Northern,central,hydro,45.0,259.5,nimmo-bazgo-hps
+KADAMPARI HPS,Tamil Nadu,Southern,state,hydro,400.0,256.8,kadamparai-psp
+NAGARJUN SGR RBC HPS,Andhra Pradesh,Southern,state,hydro,90.0,255.3,nagarjun-sgr-rbc-hps
+AND. NICOBAR Pvt. DG,Andaman and Nicobar Islands,,pvt,gas,35.19,251.4,and-nicobar-pvt-dg
+ANTA CCPP,Rajasthan,Northern,central,gas,419.33,251.3,anta-ccpp
+KUTTIYADI HPS,Kerala,Southern,state,hydro,75.0,243.6,kuttiyadi-hps
+DOYANG HPS,Nagaland,North-Eastern,central,hydro,75.0,228.8,doyang-hps
+DHALIPUR HPS,Uttarakhand,Northern,state,hydro,51.0,226.3,dhalipur-hps
+KOYNA DPH HPS,Maharashtra,Western,state,hydro,36.0,220.9,koyna-dph-hps
+GANDHI SAGAR HPS,Madhya Pradesh,Western,state,hydro,115.0,219.9,gandhi-sagar-hps
+CHAKABURA TPP,Chhattisgarh,Western,pvt,coal,30.0,212.7,chakabura-tpp
+GIRI BATA HPS,Himachal Pradesh,Northern,state,hydro,60.0,212.4,giri-bata-hps
+KASHANG INTEGRATED HEP,Himachal Pradesh,Northern,state,hydro,195.0,211.6,kashang-integrated-hep
+METTUR DAM HPS,Tamil Nadu,Southern,state,hydro,50.0,210.8,mettur-dam
+CHUTAK HPS,Ladakh,Northern,central,hydro,44.0,206.2,chutak-hps
+KURICHU,Bhutan,Import,unknown,import,0.0,204.6,
+HAZIRA CCPP EXT,Gujarat,Western,state,gas,351.0,202.7,hazira-ccpp-ext
+KUTTIYADI EXTN HPS,Kerala,Southern,state,hydro,50.0,201.5,kuttiyadi-extn-hps
+BANSAGAR-III HPS,Madhya Pradesh,Western,state,hydro,60.0,195.9,bansagar-iii-hps
+NEW UMTRU HPS,Meghalaya,North-Eastern,state,hydro,40.0,195.5,new-umtru-hps
+KHATIMA HPS,Uttarakhand,Northern,state,hydro,41.400000000000006,195.1,khatima-hps
+TEESTA LOW DAM-III HPS,West Bengal,Eastern,central,hydro,132.0,193.6,teesta-low-dam-iii-hps
+JALDHAKA HPS ST-I,West Bengal,Eastern,state,hydro,36.0,192.6,jaldhaka-hps-st-i
+RAMMAM HPS,West Bengal,Eastern,state,hydro,50.0,192.5,rammam-hps
+LIGANAMAKKI HPS,Karnataka,Southern,state,hydro,55.0,187.9,liganamakki-hps
+MAITHON HPS,West Bengal,Eastern,central,hydro,63.2,187.1,maithon-hps
+FARIDABAD CCPP,Haryana,Northern,central,gas,431.59,185.5,faridabad-ccpp
+KARAIKAL CCPP,Puducherry,Southern,state,gas,32.5,184.3,karaikal-ccpp
+PANNIAR HPS,Kerala,Southern,state,hydro,30.0,177.7,panniar-hps
+MAHI BAJAJ-I HPS,Rajasthan,Northern,state,hydro,50.0,175.0,mahi-bajaj-i-hps
+KUNDAH-IV HPS,Tamil Nadu,Southern,state,hydro,100.0,174.7,kundah-4
+UMIAM HPS ST-IV,Meghalaya,North-Eastern,state,hydro,60.0,174.2,umiam-hps-st-iv
+ALIYAR HPS,Tamil Nadu,Southern,state,hydro,60.0,174.2,aliyar
+SIVASAMUNDRUM HPS,Karnataka,Southern,state,hydro,42.0,168.3,sivasamundrum-hps
+KUNDAH-I HPS,Tamil Nadu,Southern,state,hydro,60.0,167.0,kundah-1
+MADHIKHERA HPS,Madhya Pradesh,Western,state,hydro,60.0,163.2,madhikhera-hps
+GAMA CCPP,Uttarakhand,Northern,pvt,gas,225.0,158.6,gama-ccpp
+CHANJU-I HPS,Himachal Pradesh,Northern,pvt,hydro,36.0,154.8,chanju-i-hps
+PAPANASAM HPS,Tamil Nadu,Southern,state,hydro,32.0,153.5,papanasam
+SARKARPATHY HPS,Tamil Nadu,Southern,state,hydro,30.0,153.1,sarkarpathy
+KULHAL HPS,Uttarakhand,Northern,state,hydro,30.0,147.0,kulhal-hps
+PANCHET HPS,Jharkhand,Eastern,central,hydro,80.0,144.1,panchet-hps
+ROKHIA GT,Tripura,North-Eastern,state,gas,63.0,142.7,rokhia-gt
+THOTTIYAR HPS,Kerala,Southern,state,hydro,40.0,138.1,thottiyar-hps
+VAITARNA HPS,Maharashtra,Western,state,hydro,60.0,137.7,vaitarna-hps
+PORINGALKUTTU HPS,Kerala,Southern,state,hydro,36.0,137.7,poringalkuttu-hps
+SAINJ HPS,Himachal Pradesh,Northern,state,hydro,100.0,133.9,sainj-hps
+SURULIYAR HPS,Tamil Nadu,Southern,state,hydro,35.0,131.3,suruliyar
+MATATILA HPS,Uttar Pradesh,Northern,state,hydro,30.599999999999998,128.2,matatila-hps
+DHAKRANI HPS,Uttarakhand,Northern,state,hydro,33.75,126.4,dhakrani-hps
+POCHAMPAD HPS,Telangana,Southern,state,hydro,36.0,123.5,pochampad-hps
+KHANDONG HPS,Assam,North-Eastern,central,hydro,46.0,121.0,khandong-hps
+GHATGHAR PSS HPS,Maharashtra,Western,state,hydro,250.0,116.6,ghatghar-pss-hps
+NAGARJUN SGR LBC HPS,Telangana,Southern,state,hydro,60.0,116.0,nagarjun-sgr-lbc-hps
+TILLARI HPS,Maharashtra,Western,state,hydro,60.0,112.5,tillari-hps
+UPPER SINDH-II HPS,Jammu and Kashmir,Northern,state,hydro,105.0,109.1,upper-sindh-ii-hps
+AND. NICOBAR DG,Andaman and Nicobar Islands,,state,gas,57.52,107.6,and-nicobar-dg
+MUNIRABAD HPS,Karnataka,Southern,state,hydro,28.0,104.5,munirabad-hps
+BHAWANI KATTAL,Tamil Nadu,Southern,state,hydro,30.0,103.3,bhavani-kattalai-1
+KHONDONG HPS,Assam,North-Eastern,central,hydro,50.0,99.3,
+LOWER METTUR-II HPS,Tamil Nadu,Southern,state,hydro,30.0,98.1,lower-mettur-2
+T B DAM HPS,Karnataka,Southern,state,hydro,36.0,97.0,t-b-dam-hps
+BHIRA TAIL RACE HPS,Maharashtra,Western,state,hydro,80.0,96.0,bhira-tail-race-hps
+LOWER METTUR-I HPS,Tamil Nadu,Southern,state,hydro,30.0,95.6,lower-mettur-1
+MOYAR HPS,Tamil Nadu,Southern,state,hydro,40.0,95.1,moyar
+BANSAGAR-II HPS,Madhya Pradesh,Western,state,hydro,30.0,95.0,bansagar-ii-hps
+UMIAM HPS ST-I,Meghalaya,North-Eastern,state,hydro,36.0,92.9,umiam-hps-st-i
+BHAWANI BARRAGE-II HPS,Tamil Nadu,Southern,state,hydro,30.0,91.0,bhavani-kattalai-2
+PIPAVAV CCPP,Gujarat,Western,state,gas,702.0,90.1,pipavav-ccpp
+GHAT PRABHA HPS,Karnataka,Southern,state,hydro,32.0,88.6,ghat-prabha-hps
+LOWER METTUR-III HPS,Tamil Nadu,Southern,state,hydro,30.0,88.5,lower-mettur-3
+RAJGHAT HPS,Madhya Pradesh,Western,state,hydro,45.0,87.3,rajghat-hps
+HAMPI HPS,Karnataka,Southern,state,hydro,36.0,85.2,hampi-hps
+DHUVARAN CCPP,Gujarat,Western,state,gas,594.72,81.3,dhuvaran-ccpp
+KUNDAH-V HPS,Tamil Nadu,Southern,state,hydro,40.0,76.7,kundah-5
+NAGARJUN SGR TPD,Andhra Pradesh,Southern,state,hydro,50.0,75.8,nagarjun-sgr-tpd
+PALLIVASAL HPS,Kerala,Southern,state,hydro,37.5,74.7,pallivasal-hps
+BHAWANI BARRAGE-III HPS,Tamil Nadu,Southern,state,hydro,30.0,72.5,bhavani-kattalai-3
+KODAYAR-II HPS,Tamil Nadu,Southern,state,hydro,40.0,71.8,kodayar-2
+LOWER METTUR-IV HPS,Tamil Nadu,Southern,state,hydro,30.0,67.3,lower-mettur-4
+LAKSHADWEEP DG,Lakshadweep,,state,gas,26.83,65.0,
+BHADRA HPS,Karnataka,Southern,state,hydro,26.0,64.9,bhadra-hps
+MAHI BAJAJ-II HPS,Rajasthan,Northern,state,hydro,90.0,51.4,mahi-bajaj-ii-hps
+LAKSHDWEEP DG,Lakshadweep,,state,gas,26.83,43.7,
+PARSON`S VALLEY HPS,Tamil Nadu,Southern,state,hydro,30.0,40.8,kundah-6
+PYKARA HPS,Tamil Nadu,Southern,state,hydro,59.2,36.4,pykara
+BHANDARDHARA HPS ST-II,Maharashtra,Western,pvt,hydro,34.0,29.2,bhandardhara-hps-st-ii
+DHOLPUR CCPP,Rajasthan,Northern,state,gas,330.0,9.7,dholpur-ccpp
+KYRDEMKULAI HPS,Meghalaya,North-Eastern,state,hydro,60.0,9.4,kyrdemkulai-hps
+SUBERNREKHA-I HPS,Jharkhand,Eastern,state,hydro,65.0,1.2,subernrekha-i-hps
+MALANA-II HPS,Himachal Pradesh,Northern,pvt,hydro,100.0,0.3,malana-ii-hps
+SUBERNREKHA-II HPS,Jharkhand,Eastern,state,hydro,65.0,0.3,subernrekha-ii-hps

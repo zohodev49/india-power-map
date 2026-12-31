@@ -1,0 +1,472 @@
+station,state,fuel,plant_id
+VINDHYACHAL STPS,Madhya Pradesh,coal,vindhyachal-stps
+SASAN UMTPP,Madhya Pradesh,coal,sasan-umtpp
+SIPAT STPS,Chhattisgarh,coal,sipat-stps
+RIHAND STPS,Uttar Pradesh,coal,rihand-stps
+ADANI POWER LIMITED TIRODA TPP,Maharashtra,coal,adani-power-limited-tiroda-tpp
+TALCHER STPS,Odisha,coal,talcher-stps
+BARH STPS,Bihar,coal,barh-stps
+KORBA STPS,Chhattisgarh,coal,korba-stps
+TAMNAR TPP,Chhattisgarh,coal,tamnar-tpp
+ANPARA TPS,Uttar Pradesh,coal,anpara-tps
+KAHALGAON TPS,Bihar,coal,kahalgaon-tps
+CHANDRAPUR(MAHARASHTRA) STPS,Maharashtra,coal,chandrapur-maharashtra-stps
+Dr. N.TATA RAO TPS,Andhra Pradesh,coal,dr-n-tata-rao-tps
+KUDANKULAM,Tamil Nadu,nuclear,kudankulam
+MAUDA TPS,Maharashtra,coal,mauda-tps
+KAKRAPARA,Gujarat,nuclear,kakrapara
+MEJIA TPS,West Bengal,coal,mejia-tps
+RAMAGUNDEM STPS,Telangana,coal,ramagundem-stps
+SHREE SINGAJI TPP,Madhya Pradesh,coal,shree-singaji-tpp
+SINGRAULI STPS,Uttar Pradesh,coal,singrauli-stps
+ADANI POWER LIMITED MUNDRA TPP - I & II,Gujarat,coal,adani-power-limited-mundra-tpp-iii
+SAGARDIGHI TPS,West Bengal,coal,sagardighi-tps
+MUNDRA UMTPP,Gujarat,coal,mundra-umtpp
+NORTH KARANPURA TPP,Jharkhand,coal,north-karanpura-tpp
+IB VALLEY TPS,Odisha,coal,ib-valley-tps
+NABINAGAR STPP,Bihar,coal,nabinagar-stpp
+KUDGI STPP,Karnataka,coal,kudgi-stpp
+DAMODARAM SANJEEVAIAH TPS,Andhra Pradesh,coal,damodaram-sanjeevaiah-tps
+PRAYAGRAJ TPP,Uttar Pradesh,coal,prayagraj-tpp
+KORADI TPS,Maharashtra,coal,koradi-tps
+ADANI POWER LIMITED MUNDRA TPP - III,Gujarat,coal,adani-power-limited-mundra-tpp-iii
+LARA TPP,Chhattisgarh,coal,lara-tpp
+FARAKKA STPS,West Bengal,coal,farakka-stps
+RAJASTHAN A.P.S.,Rajasthan,nuclear,rajasthan-a-p-s
+LALITPUR TPS,Uttar Pradesh,coal,lalitpur-tps
+SIMHADRI,Andhra Pradesh,coal,simhadri
+DARLIPALI STPS,Odisha,coal,darlipali-stps
+TALWANDI SABO TPP,Punjab,coal,talwandi-sabo-tpp
+OBRA TPS,Uttar Pradesh,coal,obra-tps
+TELANGANA STPP PH-1,Telangana,coal,telangana-stpp-ph-1
+BELLARY TPS,Karnataka,coal,bellary-tps
+AMRAVATI TPS,Maharashtra,coal,amravati-tps
+GADARWARA TPP,Madhya Pradesh,coal,gadarwara-tpp
+DADRI (NCTPP),Uttar Pradesh,coal,dadri-nctpp
+BHUSAWAL TPS,Maharashtra,coal,bhusawal-tps
+SGPL TPP,Andhra Pradesh,coal,sgpl-tpp
+RAJPURA TPP,Punjab,coal,rajpura-tpp
+UCHPINDA TPP,Chhattisgarh,coal,uchpinda-tpp
+RAICHUR TPS,Karnataka,coal,raichur-tps
+ADANI POWER LIMITED KAWAI TPP,Rajasthan,coal,adani-power-limited-kawai-tpp
+BARADARHA TPS,Chhattisgarh,coal,baradarha-tps
+UNCHAHAR TPS,Uttar Pradesh,coal,unchahar-tps
+DERANG TPP,Odisha,coal,derang-tpp
+NIGRI TPP,Madhya Pradesh,coal,nigri-tpp
+ADANI POWER LIMITED RAIPUR TPP,Chhattisgarh,coal,adani-power-limited-raipur-tpp
+RAYALASEEMA TPS,Andhra Pradesh,coal,rayalaseema-tps
+JSW Mahanadi Power Company Limited,Chhattisgarh,coal,jsw-mahanadi-power-company-limited
+TANDA TPS,Uttar Pradesh,coal,tanda-tps
+SANJAY GANDHI TPS,Madhya Pradesh,coal,sanjay-gandhi-tps
+ANUPPUR TPP,Madhya Pradesh,coal,anuppur-tpp
+VALLUR TPP,Tamil Nadu,coal,ntecl-vallur
+KORBA-WEST TPS,Chhattisgarh,coal,korba-west-tps
+KHAPARKHEDA TPS,Maharashtra,coal,khaparkheda-tps
+BAKRESWAR TPS,West Bengal,coal,bakreswar-tps
+KHURJA TPP,Uttar Pradesh,coal,khurja-tpp
+PAINAMPURAM TPP,Andhra Pradesh,coal,painampuram-tpp
+KHARGONE STPP,Madhya Pradesh,coal,khargone-stpp
+WANAKBORI TPS,Gujarat,coal,wanakbori-tps
+MAHAN TPP,Madhya Pradesh,coal,mahan-tpp
+SINGARENI TPP,Telangana,coal,singareni-tpp
+OP JINDAL TPS,Chhattisgarh,coal,op-jindal-tps
+SURATGARH STPS,Rajasthan,coal,suratgarh-stps
+INDIRA GANDHI STPP,Haryana,coal,indira-gandhi-stpp
+MEJA STPP,Uttar Pradesh,coal,meja-stpp
+ANPARA C TPS,Uttar Pradesh,coal,anpara-c-tps
+KAMALANGA TPS,Odisha,coal,kamalanga-tps
+YADADRI TPS,Telangana,coal,yadadri-tps
+KAKATIYA TPS,Telangana,coal,kakatiya-tps
+MAHATMA GANDHI TPS,Haryana,coal,mahatma-gandhi-tps
+TARAPUR,Maharashtra,nuclear,tarapur
+SOLAPUR STPS,Maharashtra,coal,solapur-stps
+ADANI POWER LIMITED UDUPI TPP,Karnataka,coal,adani-power-limited-udupi-tpp
+KOTA TPS,Rajasthan,coal,kota-tps
+SURATGARH TPS,Rajasthan,coal,suratgarh-tps
+CHHABRA-II TPP,Rajasthan,coal,chhabra-ii-tpp
+ROSA TPP Ph-I,Uttar Pradesh,coal,rosa-tpp-ph-i
+MUTHIARA TPP,Tamil Nadu,coal,mutiara-coastal-energen
+MARWA TPS,Chhattisgarh,coal,marwa-tps
+DURGAPUR STEEL TPS,West Bengal,coal,durgapur-steel-tps
+MAITHON RB TPP,Jharkhand,coal,maithon-rb-tpp
+KALISINDH TPS,Rajasthan,coal,kalisindh-tps
+SALAYA TPP,Gujarat,coal,salaya-tpp
+NEYVELI TPS-II,Tamil Nadu,coal,neyveli-tps-2
+NATHPA JHAKRI HPS,Himachal Pradesh,hydro,nathpa-jhakri-hps
+VIZAG TPP,Andhra Pradesh,coal,vizag-tpp
+KODARMA TPP,Jharkhand,coal,kodarma-tpp
+JALIPA KAPURDI TPP,Rajasthan,coal,jalipa-kapurdi-tpp
+PATRATU STPP,Jharkhand,coal,patratu-stpp
+GHATAMPUR TPP,Uttar Pradesh,coal,ghatampur-tpp
+YERMARUS TPP,Karnataka,coal,yermarus-tpp
+NABINAGAR TPP,Bihar,coal,nabinagar-tpp
+BHADRADRI TPP,Telangana,coal,bhadradri-tpp
+KAIGA,Karnataka,nuclear,kaiga
+RAGHUNATHPUR TPP,West Bengal,coal,raghunathpur-tpp
+ITPCL TPP,Tamil Nadu,coal,itpcl-cuddalore
+KOTHAGUDEM TPS (NEW),Telangana,coal,kothagudem-tps-new
+NTPL TUTICORIN TPP,Tamil Nadu,coal,ntpl-tuticorin
+BUDGE BUDGE TPS,West Bengal,coal,budge-budge-tps
+METTUR TPS,Tamil Nadu,coal,mettur-tps-1
+GH TPS (LEH.MOH.),Punjab,coal,
+KOLAGHAT TPS,West Bengal,coal,kolaghat-tps
+HALDIA TPP,West Bengal,coal,haldia-tpp
+RAJIV GANDHI TPS,Haryana,coal,rajiv-gandhi-tps
+NEYVELI NEW TPP,Tamil Nadu,coal,neyveli-new-tps
+HARDUAGANJ TPS,Uttar Pradesh,coal,harduaganj-tps
+SHARAVATHI HPS,Karnataka,hydro,sharavathi-hps
+BONGAIGAON TPP,Assam,coal,bongaigaon-tpp
+TUTICORIN TPS,Tamil Nadu,coal,ttps
+JSW Energy Utkal Limited,Odisha,coal,jsw-energy-utkal-limited
+NORTH CHENNAI TPS STAGE 2,Tamil Nadu,coal,nctps-2
+GMR WARORA TPS,Maharashtra,coal,gmr-warora-tps
+BALCO TPS,Chhattisgarh,coal,balco-tps
+DHARIWAL TPP,Maharashtra,coal,dhariwal-tpp
+PARICHHA TPS,Uttar Pradesh,coal,parichha-tps
+KOTHAGUDEM TPS (STAGE-7),Telangana,coal,kothagudem-tps-stage-7
+UKAI TPS,Gujarat,coal,ukai-tps
+BUTIBORI TPP,Maharashtra,coal,butibori-tpp
+NAWAPARA TPP,Chhattisgarh,coal,nawapara-tpp
+PATHADI TPP,Chhattisgarh,coal,pathadi-tpp
+PANIPAT TPS,Haryana,coal,panipat-tps
+PARLI TPS,Maharashtra,coal,parli-tps
+AKALTARA TPS,Chhattisgarh,coal,
+KARCHAM WANGTOO HPS,Himachal Pradesh,hydro,karcham-wangtoo-hps
+BINJKOTE TPP,Chhattisgarh,coal,binjkote-tpp
+ADANI POWER LIMITED RAIGARH TPP,Chhattisgarh,coal,adani-power-limited-raigarh-tpp
+DSPM TPS,Chhattisgarh,coal,dspm-tps
+SANTALDIH TPS,West Bengal,coal,santaldih-tps
+TROMBAY TPS,Maharashtra,coal,trombay-tps
+LOWER SUBANSIRI HEP,Arunachal Pradesh,hydro,
+TRIPURA CCPP,Tripura,gas,tripura-ccpp
+CHANDRAPURA(DVC) TPS,Jharkhand,coal,chandrapura-dvc-tps
+BHILAI TPS,Chhattisgarh,coal,bhilai-tps
+ROPAR TPS,Punjab,coal,ropar-tps
+SATPURA TPS,Madhya Pradesh,coal,satpura-tps
+VEDANTA TPP,Odisha,coal,vedanta-tpp
+SEIONI TPP,Madhya Pradesh,coal,seioni-tpp
+WARDHA WARORA TPP,Maharashtra,coal,wardha-warora-tpp
+D.P.L. TPS,West Bengal,coal,d-p-l-tps
+MAHADEV PRASAD STPP,Jharkhand,coal,mahadev-prasad-stpp
+PANKI TPS EXT,Uttar Pradesh,coal,panki-tps-ext
+NARORA A.P.S.,Uttar Pradesh,nuclear,narora-a-p-s
+BINA TPS,Madhya Pradesh,coal,bina-tps
+TORANGALLU TPS(SBU-II),Karnataka,coal,torangallu-tps-sbu-ii
+PINNAPURAM HPS,Andhra Pradesh,hydro,pinnapuram-hps
+CHHABRA-I PH-1 TPP,Rajasthan,coal,chhabra-i-ph-1-tpp
+KALINADI HPS,Karnataka,hydro,kalinadi-hps
+JAWAHARPUR STPP,Uttar Pradesh,coal,jawaharpur-stpp
+NORTH CHENNAI TPS STAGE 1,Tamil Nadu,coal,nctps-1
+BOKARO TPS `A` EXP,Jharkhand,coal,bokaro-tps-a-exp
+BARAUNI TPS,Bihar,coal,barauni-tps
+CHHABRA-I PH-2 TPP,Rajasthan,coal,chhabra-i-ph-2-tpp
+TEHRI ST-1 HPS,Uttarakhand,hydro,tehri-st-1-hps
+SURAT LIG. TPS,Gujarat,coal,surat-lig-tps
+DAHANU TPS,Maharashtra,coal,dahanu-tps
+YAMUNA NAGAR TPS,Haryana,coal,yamuna-nagar-tps
+PARAS TPS,Maharashtra,coal,paras-tps
+KAMENG HPS,Arunachal Pradesh,hydro,kameng-hps
+BUXAR TPP,Bihar,coal,buxar-tpp
+TUTICORIN TPP ST-IV,Tamil Nadu,coal,sepc-tuticorin
+KOLDAM,Himachal Pradesh,hydro,koldam
+NASIK TPS,Maharashtra,coal,nasik-tps
+SALAL HPS,Jammu and Kashmir,hydro,salal-hps
+METTUR TPS-II,Tamil Nadu,coal,mettur-tps-2
+SIMHAPURI TPS,Andhra Pradesh,coal,simhapuri-tps
+GOINDWAL SAHIB TPP,Punjab,coal,goindwal-sahib-tpp
+INDIRA SAGAR HPS,Madhya Pradesh,hydro,indira-sagar-hps
+BHAKRA RIGHT HPS,Himachal Pradesh,hydro,bhakra-right-hps
+URAN CCPP,Maharashtra,gas,uran-ccpp
+MEENAKSHI ENERGY LTD,Andhra Pradesh,coal,meenakshi-energy-ltd
+URI-I HPS,Jammu and Kashmir,hydro,uri-i-hps
+MUZAFFARPUR TPS,Bihar,coal,muzaffarpur-tps
+TENUGHAT TPS,Jharkhand,coal,tenughat-tps
+IDUKKI HPS,Kerala,hydro,idukki-hps
+TALA,Bhutan,import,
+PRAGATI CCGT-III,Delhi,gas,pragati-ccgt-iii
+BHAKRA LEFT HPS,Himachal Pradesh,hydro,bhakra-left-hps
+DEHAR HPS,Himachal Pradesh,hydro,dehar-hps
+SABARMATI (D-F STATIONS),Gujarat,coal,sabarmati-d-f-stations
+PUNATSANGCHHU-II,Bhutan,import,
+NORTH CHENNAI TPS STAGE 3,Tamil Nadu,coal,nctps-3
+Vedanta Ltd Chhattisgarh TPP,Chhattisgarh,coal,vedanta-ltd-chhattisgarh-tpp
+PARBATI-II HPS,Himachal Pradesh,hydro,parbati-ii-hps
+UPPER INDRAVATI HPS,Odisha,hydro,upper-indravati-hps
+NEYVELI ( EXT) TPS,Tamil Nadu,coal,neyveli-tps-1-expansion
+OPG Power Generation Private Limited,Tamil Nadu,coal,opg-gummidipoondi
+BANDAKHAR TPP,Chhattisgarh,coal,bandakhar-tpp
+MANGDECHHU,Bhutan,import,
+SHIRPUR TPP,Maharashtra,coal,shirpur-tpp
+BAGLIHAR HPS,Jammu and Kashmir,hydro,baglihar-hps
+HIRANMAYE TPP,West Bengal,coal,hiranmaye-tpp
+TORANGALLU TPS(SBU-I),Karnataka,coal,torangallu-tps-sbu-i
+NEYVELI TPS-II EXP,Tamil Nadu,coal,neyveli-tps-2-expansion
+SUGEN CCPP,Gujarat,gas,sugen-ccpp
+BHAVNAGAR CFBC TPP,Gujarat,coal,bhavnagar-cfbc-tpp
+S SAROVAR RBPH HPS,Gujarat,hydro,s-sarovar-rbph-hps
+DULHASTI HPS,Jammu and Kashmir,hydro,dulhasti-hps
+KOYNA-IV HPS,Maharashtra,hydro,koyna-iv-hps
+PONG HPS,Himachal Pradesh,hydro,pong-hps
+RAMPUR HPS,Himachal Pradesh,hydro,rampur-hps
+CHAMERA-I HPS,Himachal Pradesh,hydro,chamera-i-hps
+BARSINGSAR LIGNITE,Rajasthan,coal,barsingsar-lignite
+BAGLIHAR II HPS,Jammu and Kashmir,hydro,baglihar-ii-hps
+TEHRI PSP,Uttarakhand,hydro,tehri-psp
+VISHNU PRAYAG HPS,Uttarakhand,hydro,vishnu-prayag-hps
+JOJOBERA TPS,Jharkhand,coal,jojobera-tps
+BANDEL TPS,West Bengal,coal,bandel-tps
+MADRAS A.P.S.,Tamil Nadu,nuclear,maps-kalpakkam
+GANDHI NAGAR TPS,Gujarat,coal,
+RANJIT SAGAR HPS,Punjab,hydro,ranjit-sagar-hps
+NEYVELI TPS(Z),Tamil Nadu,coal,taqa-neyveli
+AMARKANTAK EXT TPS,Madhya Pradesh,coal,amarkantak-ext-tps
+KISHANGANGA HPS,Jammu and Kashmir,hydro,kishanganga-hps
+SRISAILAM LB HPS,Telangana,hydro,srisailam-lb-hps
+BELA TPS,Maharashtra,coal,bela-tps
+URI-II HPS,Jammu and Kashmir,hydro,uri-ii-hps
+OMKARESHWAR HPS,Madhya Pradesh,hydro,omkareshwar-hps
+RATNAGIRI CCPP,Maharashtra,gas,ratnagiri-ccpp
+SHREE CEMENT LTD TPS,Rajasthan,coal,shree-cement-ltd-tps
+SHRINAGAR HPS,Uttarakhand,hydro,shrinagar-hps
+VARAHI HPS,Karnataka,hydro,varahi-hps
+NAGARJUN SGR HPS,Telangana,hydro,nagarjun-sgr-hps
+BALIMELA HPS,Odisha,hydro,balimela-hps
+KATHALGURI CCPP,Assam,gas,kathalguri-ccpp
+SABARIGIRI HPS,Kerala,hydro,sabarigiri-hps
+KASAIPALLI TPP,Chhattisgarh,coal,kasaipalli-tpp
+MUKERIAN-I HPS,Punjab,hydro,mukerian-i-hps
+CHAMERA-II HPS,Himachal Pradesh,hydro,chamera-ii-hps
+PARBATI-III HPS,Himachal Pradesh,hydro,parbati-iii-hps
+S SAROVAR CHPH HPS,Gujarat,hydro,s-sarovar-chph-hps
+TROMBAY CCPP,Maharashtra,gas,trombay-ccpp
+KOTESHWAR HPS,Uttarakhand,hydro,koteshwar-hps
+PURULIA PSS HPS,West Bengal,hydro,purulia-pss-hps
+MANERI BHALI-II HPS,Uttarakhand,hydro,maneri-bhali-ii-hps
+BASPA HPS,Himachal Pradesh,hydro,baspa-hps
+JSW RATNAGIRI TPP,Maharashtra,coal,jsw-ratnagiri-tpp
+BANSAGAR TONS-I HPS,Madhya Pradesh,hydro,bansagar-tons-i-hps
+DHAULI GANGA HPS,Uttarakhand,hydro,dhauli-ganga-hps
+LOWER SILERU HPS,Andhra Pradesh,hydro,lower-sileru-hps
+TEESTA V HPS,Sikkim,hydro,teesta-v-hps
+KOPILI HPS,Assam,hydro,kopili-hps
+KUTEHR HPS,Himachal Pradesh,hydro,kutehr-hps
+DGEN MEGA CCPP,Gujarat,gas,dgen-mega-ccpp
+PRAGATI CCPP,Delhi,gas,pragati-ccpp
+KOYNA-I&II HPS,Maharashtra,hydro,koyna-i-ii-hps
+CHAMERA-III HPS,Himachal Pradesh,hydro,chamera-iii-hps
+RENGALI HPS,Odisha,hydro,rengali-hps
+SIKKA REP. TPS,Gujarat,coal,sikka-rep-tps
+HIRAKUD HPS,Odisha,hydro,hirakud-hps
+RIHAND HPS,Uttar Pradesh,hydro,rihand-hps
+CHIBRO (YAMUNA) HPS,Uttarakhand,hydro,chibro-yamuna-hps
+NORTH CHENNAI TPS,Tamil Nadu,coal,
+UPPER KOLAB HPS,Odisha,hydro,upper-kolab-hps
+SOUTHERN REPL. TPS,West Bengal,coal,southern-repl-tps
+UKAI HPS,Gujarat,hydro,ukai-hps
+RANGANADI HPS,Arunachal Pradesh,hydro,ranganadi-hps
+LOWER JHELUM HPS,Jammu and Kashmir,hydro,lower-jhelum-hps
+BAJOLI HOLI HPS,Himachal Pradesh,hydro,bajoli-holi-hps
+AKRIMOTA LIG TPS,Gujarat,coal,akrimota-lig-tps
+CHILLA HPS,Uttarakhand,hydro,chilla-hps
+KUTTALAM CCPP,Tamil Nadu,gas,kuttalam-gtps
+TEESTA LOW DAM-IV HPS,West Bengal,hydro,teesta-low-dam-iv-hps
+VALUTHUR CCPP,Tamil Nadu,gas,valuthur-gtps
+BAIRA SIUL HPS,Himachal Pradesh,hydro,baira-siul-hps
+KOYNA-III HPS,Maharashtra,hydro,koyna-i-ii-hps
+RAMGARH CCPP,Rajasthan,gas,ramgarh-ccpp
+KALINADI SUPA HPS,Karnataka,hydro,kalinadi-supa-hps
+NAMRUP CCPP,Assam,gas,namrup-ccpp
+ALLAIN DUHANGAN HPS,Himachal Pradesh,hydro,allain-duhangan-hps
+YELAHANKA CCPP,Karnataka,gas,yelahanka-ccpp
+JOG HPS,Karnataka,hydro,jog-hps
+KOTLA HPS,Punjab,hydro,kotla-hps
+GANGUWAL HPS,Punjab,hydro,ganguwal-hps
+RATIJA TPS,Chhattisgarh,coal,ratija-tps
+DIKCHU HPS,Sikkim,hydro,dikchu-hps
+NIWARI TPP,Madhya Pradesh,coal,niwari-tpp
+DADRI CCPP,Uttar Pradesh,gas,dadri-ccpp
+SRISAILAM HPS,Andhra Pradesh,hydro,srisailam-hps
+GERUSUPPA HPS,Karnataka,hydro,gerusuppa-hps
+CHUZACHEN HPS,Sikkim,hydro,chuzachen-hps
+BHIRA HPS,Maharashtra,hydro,bhira-hps
+BARGI HPS,Madhya Pradesh,hydro,bargi-hps
+LARJI HPS,Himachal Pradesh,hydro,larji-hps
+LOKTAK HPS,Manipur,hydro,loktak-hps
+LAKWA REPLACEMENT POWER PROJECT,Assam,gas,lakwa-replacement-power-project
+SANJAY HPS,Himachal Pradesh,hydro,sanjay-hps
+TUTICORIN (P) TPP,Tamil Nadu,coal,ind-barath-tuticorin
+TANAKPUR HPS,Uttarakhand,hydro,tanakpur-hps
+PERIYAR HPS,Tamil Nadu,hydro,periyar
+AGARTALA GT,Tripura,gas,agartala-gt
+MANERI BHALI-I HPS,Uttarakhand,hydro,maneri-bhali-i-hps
+MONARCHAK CCPP,Tripura,gas,monarchak-ccpp
+SHANAN HPS,Himachal Pradesh,hydro,shanan-hps
+KAWAS CCPP,Gujarat,gas,kawas-ccpp
+SVPL TPP,Chhattisgarh,coal,svpl-tpp
+JORETHANG LOOP,Sikkim,hydro,jorethang-loop
+LOWER PERIYAR HPS,Kerala,hydro,lower-periyar-hps
+UPPER SILERU HPS,Andhra Pradesh,hydro,upper-sileru-hps
+TASHIDING HPS,Sikkim,hydro,tashiding-hps
+GANDHAR CCPP,Gujarat,gas,gandhar-ccpp
+RONGNICHU HPS,Sikkim,hydro,rongnichu-hps
+KARBI LANGPI HPS,Assam,hydro,karbi-langpi-hps
+SEWA-II HPS,Jammu and Kashmir,hydro,sewa-ii-hps
+Maadurga Thermal Power Company Ltd.,Odisha,coal,maadurga-thermal-power-company-ltd
+KUNDAH-II HPS,Tamil Nadu,hydro,kundah-2
+ALMATTI DPH HPS,Karnataka,hydro,almatti-dph-hps
+AURAIYA CCPP,Uttar Pradesh,gas,auraiya-ccpp
+SINGOLI BHATWARI HPS,Uttarakhand,hydro,singoli-bhatwari-hps
+THAMMINAPATNAM TPS,Andhra Pradesh,coal,
+KUTCH LIG. TPS,Gujarat,coal,kutch-lig-tps
+MACHKUND HPS,Odisha,hydro,machkund-hps
+MYNTDU(LESHKA) St-1 HPS,Meghalaya,hydro,myntdu-leshka-st-1-hps
+KHODRI HPS,Uttarakhand,hydro,khodri-hps
+KUNDARKI TPS,Uttar Pradesh,coal,kundarki-tps
+MAQSOODPUR TPS,Uttar Pradesh,coal,
+UTRAULA TPS,Uttar Pradesh,coal,utraula-tps
+BARKHERA TPS,Uttar Pradesh,coal,barkhera-tps
+BHIRA PSS HPS,Maharashtra,hydro,bhira-pss-hps
+KHAMBARKHERA TPS,Uttar Pradesh,coal,khambarkhera-tps
+BHIVPURI HPS,Maharashtra,hydro,bhivpuri-hps
+LAKWA GT,Assam,gas,lakwa-gt
+HASDEOBANGO HPS,Chhattisgarh,hydro,hasdeobango-hps
+RANGIT HPS,Sikkim,hydro,rangit-hps
+KADRA HPS,Karnataka,hydro,kadra-hps
+R P SAGAR HPS,Rajasthan,hydro,r-p-sagar-hps
+KODASALI HPS,Karnataka,hydro,kodasali-hps
+VYASI HPS,Uttarakhand,hydro,vyasi-hps
+UHL-III HPS,Himachal Pradesh,hydro,uhl-iii-hps
+I.P.CCPP,Delhi,gas,i-p-ccpp
+SAINJ HPS,Himachal Pradesh,hydro,sainj-hps
+PARE,Arunachal Pradesh,hydro,pare
+SORANG HPS,Himachal Pradesh,hydro,sorang-hps
+RAMGANGA HPS,Uttarakhand,hydro,ramganga-hps
+SHOLAYAR HPS (TN),Tamil Nadu,hydro,sholayar-1
+OBRA HPS,Uttar Pradesh,hydro,obra-hps
+KUTTIYADI ADDL EXTN,Kerala,hydro,kuttiyadi-addl-extn
+PENCH HPS,Maharashtra,hydro,pench-hps
+UTRAN CCPP,Gujarat,gas,utran-ccpp
+SAWRA KUDDU HPS,Himachal Pradesh,hydro,sawra-kuddu-hps
+MALANA HPS,Himachal Pradesh,hydro,malana-hps
+KHARA HPS,Uttar Pradesh,hydro,khara-hps
+NAITWAR MORI HPS,Uttarakhand,hydro,naitwar-mori-hps
+BASSI HPS,Himachal Pradesh,hydro,bassi-hps
+PALLIVASAL EXTN HPS,Kerala,hydro,pallivasal-extn-hps
+CHIPLIMA HPS,Odisha,hydro,chiplima-hps
+KHOPOLI HPS,Maharashtra,hydro,khopoli-hps
+KUNDAH-III HPS,Tamil Nadu,hydro,kundah-3
+TEESTA LOW DAM-III HPS,West Bengal,hydro,teesta-low-dam-iii-hps
+FARIDABAD CCPP,Haryana,gas,faridabad-ccpp
+PYKARA ULTMATE HPS,Tamil Nadu,hydro,pushep
+BUDHIL HPS,Himachal Pradesh,hydro,budhil-hps
+ANANDPUR SAHIB-I HPS,Punjab,hydro,anandpur-sahib-i-hps
+NIMMO BAZGO HPS,Ladakh,hydro,nimmo-bazgo-hps
+ANANDPUR SAHIB-II HPS,Punjab,hydro,anandpur-sahib-ii-hps
+KONDAPALLI EXTN CCPP,Andhra Pradesh,gas,kondapalli-extn-ccpp
+TIDONG HPS,Himachal Pradesh,hydro,tidong-hps
+ANTA CCPP,Rajasthan,gas,anta-ccpp
+IDAMALAYAR HPS,Kerala,hydro,idamalayar-hps
+METTUR TUNNEL HPS,Tamil Nadu,hydro,mettur-tunnel
+DHALIPUR HPS,Uttarakhand,hydro,dhalipur-hps
+JAWAHAR SAGAR HPS,Rajasthan,hydro,jawahar-sagar-hps
+GIRI BATA HPS,Himachal Pradesh,hydro,giri-bata-hps
+DOYANG HPS,Nagaland,hydro,doyang-hps
+GANDHI SAGAR HPS,Madhya Pradesh,hydro,gandhi-sagar-hps
+TUIRIAL HPS,Mizoram,hydro,tuirial-hps
+UNOSUGEN CCPP,Gujarat,gas,unosugen-ccpp
+AND. NICOBAR Pvt. DG,Andaman and Nicobar Islands,gas,and-nicobar-pvt-dg
+KADANA HPS,Gujarat,hydro,kadana-hps
+SENGULAM HPS,Kerala,hydro,sengulam-hps
+DHUVARAN CCPP,Gujarat,gas,dhuvaran-ccpp
+CHAKABURA TPP,Chhattisgarh,coal,chakabura-tpp
+KAKKAD HPS,Kerala,hydro,kakkad-hps
+JALDHAKA HPS ST-I,West Bengal,hydro,jaldhaka-hps-st-i
+NARIAMANGLAM HPS,Kerala,hydro,nariamanglam-hps
+LOWER JURALA HPS,Telangana,hydro,lower-jurala-hps
+RAMMAM HPS,West Bengal,hydro,rammam-hps
+PRIYADARSHNI JURALA HPS,Telangana,hydro,priyadarshni-jurala-hps
+SHOLAYAR HPS,Kerala,hydro,sholayar-hps
+KHATIMA HPS,Uttarakhand,hydro,khatima-hps
+MALANA-II HPS,Himachal Pradesh,hydro,malana-ii-hps
+KHANDONG HPS,Assam,hydro,khandong-hps
+CHUTAK HPS,Ladakh,hydro,chutak-hps
+NEW UMTRU HPS,Meghalaya,hydro,new-umtru-hps
+HAZIRA CCPP EXT,Gujarat,gas,hazira-ccpp-ext
+KOYNA DPH HPS,Maharashtra,hydro,koyna-dph-hps
+UPPER SINDH-II HPS,Jammu and Kashmir,hydro,upper-sindh-ii-hps
+KARAIKAL CCPP,Puducherry,gas,karaikal-ccpp
+KASHANG INTEGRATED HEP,Himachal Pradesh,hydro,kashang-integrated-hep
+LIGANAMAKKI HPS,Karnataka,hydro,liganamakki-hps
+PIPAVAV CCPP,Gujarat,gas,pipavav-ccpp
+PULICHINTALA HPS,Telangana,hydro,pulichintala-hps
+GHATGHAR PSS HPS,Maharashtra,hydro,ghatghar-pss-hps
+NAGARJUN SGR RBC HPS,Andhra Pradesh,hydro,nagarjun-sgr-rbc-hps
+PANCHET HPS,Jharkhand,hydro,panchet-hps
+KULHAL HPS,Uttarakhand,hydro,kulhal-hps
+BANSAGAR-III HPS,Madhya Pradesh,hydro,bansagar-iii-hps
+DHAKRANI HPS,Uttarakhand,hydro,dhakrani-hps
+KADAMPARI HPS,Tamil Nadu,hydro,kadamparai-psp
+METTUR DAM HPS,Tamil Nadu,hydro,mettur-dam
+CHANJU-I HPS,Himachal Pradesh,hydro,chanju-i-hps
+KUNDAH-I HPS,Tamil Nadu,hydro,kundah-1
+SIVASAMUNDRUM HPS,Karnataka,hydro,sivasamundrum-hps
+KUTTIYADI EXTN HPS,Kerala,hydro,kuttiyadi-extn-hps
+KUTTIYADI HPS,Kerala,hydro,kuttiyadi-hps
+AND. NICOBAR DG,Andaman and Nicobar Islands,gas,and-nicobar-dg
+KURICHU,Bhutan,import,
+MAITHON HPS,West Bengal,hydro,maithon-hps
+PAPANASAM HPS,Tamil Nadu,hydro,papanasam
+UMIAM HPS ST-IV,Meghalaya,hydro,umiam-hps-st-iv
+PANNIAR HPS,Kerala,hydro,panniar-hps
+HAMPI HPS,Karnataka,hydro,hampi-hps
+BANSAGAR-II HPS,Madhya Pradesh,hydro,bansagar-ii-hps
+ROKHIA GT,Tripura,gas,rokhia-gt
+SARKARPATHY HPS,Tamil Nadu,hydro,sarkarpathy
+CHUKHA,Bhutan,import,
+TILLARI HPS,Maharashtra,hydro,tillari-hps
+ALIYAR HPS,Tamil Nadu,hydro,aliyar
+MAHI BAJAJ-I HPS,Rajasthan,hydro,mahi-bajaj-i-hps
+Tulsyan NEC Limited,Tamil Nadu,coal,tulsyan-nec-gummidipoondi
+BHIRA TAIL RACE HPS,Maharashtra,hydro,bhira-tail-race-hps
+THOTTIYAR HPS,Kerala,hydro,thottiyar-hps
+VAITARNA HPS,Maharashtra,hydro,vaitarna-hps
+PORINGALKUTTU HPS,Kerala,hydro,poringalkuttu-hps
+MADHIKHERA HPS,Madhya Pradesh,hydro,madhikhera-hps
+SUBERNREKHA-I HPS,Jharkhand,hydro,subernrekha-i-hps
+MOYAR HPS,Tamil Nadu,hydro,moyar
+SUBERNREKHA-II HPS,Jharkhand,hydro,subernrekha-ii-hps
+MATATILA HPS,Uttar Pradesh,hydro,matatila-hps
+KUNDAH-IV HPS,Tamil Nadu,hydro,kundah-4
+RAJGHAT HPS,Madhya Pradesh,hydro,rajghat-hps
+POCHAMPAD HPS,Telangana,hydro,pochampad-hps
+SURULIYAR HPS,Tamil Nadu,hydro,suruliyar
+Nagai TPP,Tamil Nadu,coal,nagai-power
+UMIAM HPS ST-I,Meghalaya,hydro,umiam-hps-st-i
+DHOLPUR CCPP,Rajasthan,gas,dholpur-ccpp
+LOWER METTUR-II HPS,Tamil Nadu,hydro,lower-mettur-2
+LOWER METTUR-I HPS,Tamil Nadu,hydro,lower-mettur-1
+KUNDAH-V HPS,Tamil Nadu,hydro,kundah-5
+GHAT PRABHA HPS,Karnataka,hydro,ghat-prabha-hps
+BHAWANI BARRAGE-II HPS,Tamil Nadu,hydro,bhavani-kattalai-2
+LOWER METTUR-III HPS,Tamil Nadu,hydro,lower-mettur-3
+LAKSHADWEEP DG,Lakshadweep,gas,
+NAGARJUN SGR LBC HPS,Telangana,hydro,nagarjun-sgr-lbc-hps
+KODAYAR-II HPS,Tamil Nadu,hydro,kodayar-2
+T B DAM HPS,Karnataka,hydro,t-b-dam-hps
+MUNIRABAD HPS,Karnataka,hydro,munirabad-hps
+LOWER METTUR-IV HPS,Tamil Nadu,hydro,lower-mettur-4
+BHAWANI KATTAL,Tamil Nadu,hydro,bhavani-kattalai-1
+BHAWANI BARRAGE-III HPS,Tamil Nadu,hydro,bhavani-kattalai-3
+GAMA CCPP,Uttarakhand,gas,gama-ccpp
+UDANGUDI TPP,Tamil Nadu,coal,udangudi-stpp-1
+SRAVANTHI CCPP,Uttarakhand,gas,sravanthi-ccpp
+MAHI BAJAJ-II HPS,Rajasthan,hydro,mahi-bajaj-ii-hps
+NAGARJUN SGR TPD,Andhra Pradesh,hydro,nagarjun-sgr-tpd
+KHONDONG HPS,Assam,hydro,
+BHADRA HPS,Karnataka,hydro,bhadra-hps
+PALLIVASAL HPS,Kerala,hydro,pallivasal-hps
+PYKARA HPS,Tamil Nadu,hydro,pykara
+BHANDARDHARA HPS ST-II,Maharashtra,hydro,bhandardhara-hps-st-ii
+PARSON`S VALLEY HPS,Tamil Nadu,hydro,kundah-6
+KYRDEMKULAI HPS,Meghalaya,hydro,kyrdemkulai-hps
+LAKSHDWEEP DG,Lakshadweep,gas,
