@@ -323,6 +323,14 @@ The first state totals came from someone's collection that stated no licence. Be
 
 **Try:** add up the solar column in `official_2025_26.csv`. The report's own total is 174,756.51.
 
+## 45. Look at the lines too: `scripts/condense_boundaries.py`
+
+India's outline was right from the start, but the thin state lines came from an older file. They followed the Line of Control and had no border between Jammu and Kashmir and Ladakh. Checking the outline alone would have missed it. Drawing both layers in different colours showed it at once.
+
+The script keeps only lines shared by two states. It simplifies all states together, so neighbours still share one line and no gaps open up.
+
+**Try:** search `states.geojson` for "Ladakh". Which two borders does it have?
+
 ## Check yourself
 
 1. Why does the opening page use the same estimates as the rest, and not random sparks?

@@ -88,11 +88,13 @@ The scripts need Python 3 only. Run them in this order after changing data:
 | `prepare_day.py` | `day.json` |
 | `prepare_network.py` | `network.json`. Only needed when the grid files change |
 | `condense_states.py` | The yearly tables in `data-raw/states`, from the raw reports |
+| `condense_boundaries.py` | `data-raw/basemap.json`: the outline and state lines. The only script that needs extra packages |
 | `condense_readings.py` | The small tables in `data-raw/day`, from the raw readings |
 
 ## Data and licences
 
-- Plants, station output, demand and national readings, boundaries: [Power Map of India](https://github.com/reclaimchennai/power-map-india) by Reclaim Chennai, 31 December 2026. It compiles CEA, National Power Portal, MERIT and Vidyut Pravah data (Government of India). Its own additions are CC BY 4.0. Boundaries: DataMeet, CC BY 4.0.
+- Plants, station output, demand and national readings: [Power Map of India](https://github.com/reclaimchennai/power-map-india) by Reclaim Chennai, 31 December 2026. It compiles CEA, National Power Portal, MERIT and Vidyut Pravah data (Government of India). Its own additions are CC BY 4.0.
+- Boundaries (`basemap.json`): [India states](https://github.com/datameet/maps/tree/master/States) by the DataMeet India community, CC BY 4.0, simplified. We compared the outline with DataMeet's copy of the Survey of India boundary. It is simplified for the screen and not certified by the Survey of India.
 - Transmission lines, substations and many plants: © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright). `data-raw/grid`, `plants_master.csv`, `network.json` and `plants.geojson` contain or are made from them, so keep them under ODbL.
 - Pincodes: Department of Posts (GODL-India) and ISB India Data Portal (ODC-By 1.0), combined by [india-pincodes](https://github.com/ashutoshsinghai/india-pincodes) (CC BY 4.0). `post_offices_india.csv` is adapted from an ODC-By licensed database.
 - What each station made (`station_year.csv`): CEA's daily generation reports, from the Power Map of India above, added up by `condense_states.py`.
