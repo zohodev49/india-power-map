@@ -250,5 +250,9 @@ element('open-about').addEventListener('click', () => (element('about') as HTMLD
 setUpTheme();
 start().catch((error) => {
   console.error(error);
-  element('search-status').textContent = 'The map could not load. Check that you ran "npm run dev", then reload.';
+  // The map is drawn with WebGL 2, so without it a reload won't help.
+  const canDraw = document.createElement('canvas').getContext('webgl2');
+  element('search-status').textContent = canDraw
+    ? 'The map could not load. Check your internet connection, then reload the page.'
+    : 'Your browser can\'t draw this map. Turn on hardware acceleration (WebGL) in its settings, or try another browser.';
 });

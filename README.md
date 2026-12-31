@@ -103,6 +103,10 @@ The scripts need Python 3 only. Run them in this order after changing data:
 - Typeface: [Anek Latin](https://github.com/EkType/Anek) by Ek Type, SIL Open Font License 1.1. The files and licence are in `src/fonts`.
 - Ideas: [Headwatts](https://headwatts.rmcentush.com) and [Power](https://power.pras.fun). No code or data was taken from either.
 
+## Copyright
+
+© 2026 Subhash Kumar. The code is shared for viewing and learning. Please ask before reusing it. The data and font keep their own licences, listed above.
+
 ## Known limits
 
 - A click uses the nearest pincode's centre, so it can pick the wrong side of a state border.
